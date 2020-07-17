@@ -122,27 +122,22 @@ Fragt doch mal eure Verbünde nach Daten auf der Grundlage der DV.
 Karte und Tool dafür ist [Rette deine Nahverkehr](https://rettedeinennahverkehr.de/)
 
 ### Stand GTFS in Deutschland
-Daten die es aktuell veröffentlicht gibt kommen vom Delfi e.V., veröffentlicht auf opendata-oepnv.de, als NETEX und GTFS. Patrick Brosi baut aus der NETEX-Version eine GTFS-Version auf gtfs.de
-
-Holger hat [eine Übersicht über Fehler in GTFS-Feeds[(https://github.com/mfdz/GTFS-Issues) gebaut, als Public Bugtracker.
-
-DV in FR und CH: in FR sehr lückenhaft, in CH recht gut, in AT hat die ÖBB ihre Finger drauf, die einzelnen Verbünde in AT wollen die Öffnung.
+* Daten die es aktuell veröffentlicht gibt kommen vom Delfi e.V., veröffentlicht auf opendata-oepnv.de, als NETEX und GTFS. Patrick Brosi baut aus der NETEX-Version eine GTFS-Version auf gtfs.de
+* Holger hat [eine Übersicht über Fehler in GTFS-Feeds](https://github.com/mfdz/GTFS-Issues) gebaut, als Public Bugtracker.
+* DV in FR und CH: in FR sehr lückenhaft, in CH recht gut, in AT hat die ÖBB ihre Finger drauf, die einzelnen Verbünde in AT wollen die Öffnung.
 In einem Jahr muss die [PSI-Richtlinie](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32019L1024) umgesetzt werden, sollte für mehr Datenöffnung sorgen. Evtl bricht durch die PSI-Richtline der Gebührenzwang für Geodaten in den Verwaltungen.
-
-Bremen: Echtzeitdaten als -RT unter CC-BY-SA, von  <link>. Mentz-Adapter um GTFS und VDV-Fahrten zuzuordnen.
-
-VDV zu GTFS-RT: riesiger aufwand, weil matching der trip-ids. hatten keine IDs, die passten. Über PostGIS + Zeiten einigermaßen gematcht, hat nicht ganz so funktioniert.
-
-Dystonse: Nutzen Daten vom VBN, da einzige Quelle, bei denen GTFS + RT einigermaßen zusammenpasst. Matching Echtzeit funktioniert so zu 80%, 
-Bonn? "offen", man darf keine statistischen Auswertungen machen (booo!)
-
-GTFS + EFA-Verknüpfung für Realtime (ubahnverleih): An jedem Stop die Sollabfahrtszeiten der Linie in der EFA mit der aus dem GTFS verknüpfen. Hat funktioniert, aber erzeugt so viele abfragen, dass EFA evtl. kaputt gehen würde.
+* Bremen: Echtzeitdaten als -RT unter CC-BY-SA, von  <link>. Mentz-Adapter um GTFS und VDV-Fahrten zuzuordnen.
+* VDV zu GTFS-RT umwandeln: riesiger aufwand, weil matching der trip-ids. hatten keine IDs, die passten. Über PostGIS + Zeiten einigermaßen gematcht, hat nicht ganz so funktioniert.
+* Dystonse: Nutzen Daten vom VBN, da einzige Quelle, bei denen GTFS + RT einigermaßen zusammenpasst. Matching Echtzeit funktioniert so zu 80%, 
+Bonn? "offen", man darf keine statistischen Auswertungen machen (**booo!**)
+* GTFS + EFA-Verknüpfung für Realtime (ubahnverleih): An jedem Stop die Sollabfahrtszeiten der Linie in der EFA mit der aus dem GTFS verknüpfen. Hat funktioniert, aber erzeugt so viele abfragen, dass EFA evtl. kaputt gehen würde.
 
 Forderung nach GTFS-RT muss verpflichtend sein.
 Für Echtzeit in der DV dürfen die Länder (leider) selbst entscheiden. Daher Forderungen richtung Politik stellen. Über OKF? Jau, hat bei Rette deinen Nahverkehr gut funktioniert.
 
 Übersicht über GTFS-RT: https://github.com/dystonse/dystonse/blob/master/project-status/Datenquellen.md
 
+### Sonstiges
 Einfacheinsteigen: Forderung nach Einnahmedaten aus Tarifen, Verbünden um es überhaupt möglich zu machen, über neue Tarife nachzudenken. Grade passiert der Weg über Parlamente/anfragen, das sollte über IFG (Informationsfreiheitsgesetz) möglich werden.
 
 
