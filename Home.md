@@ -8,6 +8,5 @@ Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick
 **UP NEXT** 29.07.2020 um 20 Uhr - Was kann man auf kommunaler Ebene für mehr offenen Daten tun (z.B. Dienstleistungsverträge und Nahverkehrspläne)  
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
-- Vernetzung mit themenspezifischen Ansprechpartnern 
 
 
