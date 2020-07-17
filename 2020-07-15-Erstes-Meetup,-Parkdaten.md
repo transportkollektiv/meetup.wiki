@@ -34,7 +34,7 @@ Zu Beginn des ersten Treffens haben wir auch über die Ziele gesprochen, die mit
 - Bikesharing und digitransit, Openbike
 - Intermodale Mobiltiät und [MOTIS](https://motis-project.de/) **geplant für 12.08.2020**
 - frei Echtzeit Information, Pläne der NVBW hierzu, GTFS-RT im Allgemeinen in general
-- Was kann auf kommunaler Ebene für mehr offene Daten getan werden (z.B. Dienstleistungsverträge und Nahverkehrspläne) 
+- Was kann auf kommunaler Ebene für mehr offene Daten getan werden (z.B. Dienstleistungsverträge und Nahverkehrspläne) **geplant für 29.07.2020**
 -  @einfacheinsteigen und datenbasiert die Tarifplanung angehen
 
 ## Parkdaten und der Quasi-Standard "Parken-DD"
