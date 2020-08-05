@@ -1,11 +1,11 @@
-# Willkommen zum Open Transport Meetip Wiki!  
+# Willkommen zum Open Transport Meetup Wiki!  
 Das Open Transport Meetup vernetzt Interessierte rund ums Thema Open Data und Mobilität, allen voran zur Verbesserung des öffentlichen Nahverkehrs.
 
-Regelmäßige Treffen finden 2-wöchig am Mittwoch um 20 Uhr in [Big Blue Button](https://meet.systect.de/b/hol-jhh-ovk) statt. 
+Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue Button](https://meet.systect.de/b/hol-jhh-ovk) statt. 
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**UP NEXT** 29.07.2020 um 20 Uhr - Was kann man auf kommunaler Ebene für mehr offenen Daten tun (z.B. Dienstleistungsverträge und Nahverkehrspläne)  
+**UP NEXT** 12.08.2020 um 20 Uhr - [Einblick in MOTIS](https://motis-project.de/)
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
 
