@@ -95,9 +95,9 @@ Wichtig: Mit wem spreche ich?
 → Mobility Data Specification in Städte bringen
 * was zum in die hand drücken: https://radforschung.org/log/mds-zine/
 * Über Stellenangebote rausgefunden, wo Scooter Unternehmen nach Personal suchen und eine Karte daraus machen und Kommunen darauf anzusprechen und auf MDS hinzuweisen
-       * viele Mails = viele Antworten 
-       * als Ansprechpartner bescheid stehen: was soll denn eig in so eine Vereinbarung überhaup rein? https://github.com/stadtulm/mds-zonen
-       * auch Kommunen kopieren! Und das ist in dem Fall ziemlich cool! Ulm: https://www.ulm.de/-/media/ulm/vgv/vp/downloads/escooter/kooperationsvereinbarung-fr-etretrollersharing-in-ulm.pdf → Braunschweig: https://www.braunschweig.de/leben/stadtplan_verkehr/Elektrokleinstfahrzeuge-Qualitaetsvereinbarung-Stadt-Braunschweig.pdf
+ * viele Mails = viele Antworten 
+ * als Ansprechpartner bescheid stehen: was soll denn eig in so eine Vereinbarung überhaup rein? https://github.com/stadtulm/mds-zonen
+ * auch Kommunen kopieren! Und das ist in dem Fall ziemlich cool! Ulm: https://www.ulm.de/-/media/ulm/vgv/vp/downloads/escooter/kooperationsvereinbarung-fr-etretrollersharing-in-ulm.pdf → Braunschweig: https://www.braunschweig.de/leben/stadtplan_verkehr/Elektrokleinstfahrzeuge-Qualitaetsvereinbarung-Stadt-Braunschweig.pdf
 * Boilerplates zu Bereitstellungsschreiben, bspw Daten der OSM Community bereitstellen
 * Wenn man das einmal gemacht hat, wird es mit der Zeit immer leichter
 
