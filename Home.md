@@ -5,7 +5,7 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**UP NEXT** 12.08.2020 um 20 Uhr - [Einblick in MOTIS](https://motis-project.de/)
+**UP NEXT** 12.08.2020 um 20 Uhr - GTFS-RT mit [Dystonse](https://dystonse.org/about) und [Einblick in MOTIS](https://motis-project.de/)  
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
 
