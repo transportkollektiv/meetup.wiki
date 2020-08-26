@@ -5,7 +5,7 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**UP NEXT** 26.08.2020 um 20 Uhr - [@einfacheinsteigen](https://einsteigen.jetzt) und datenbasiert die Tarifplanung angehen
+**UP NEXT** 09.09.2020 um 20 Uhr - thema TBD
  
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
