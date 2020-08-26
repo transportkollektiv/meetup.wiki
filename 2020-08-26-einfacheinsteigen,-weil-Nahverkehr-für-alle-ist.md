@@ -122,8 +122,8 @@ Lab:
   * klein anfangen, zeigen, dass das geht, dass es ein ding ist, damit leute neugierig machen und so größer werden lassen
 
 ## Werbeblock - was gerade so los ist
-  * https://gobeta.de/news/deine-hacking-idee-fuer-ein-noch-lebenswerteres-muenster/
-  * https://gobeta.de/veranstaltungen/its-moin-hack/ 30.
+  * https://gobeta.de/news/deine-hacking-idee-fuer-ein-noch-lebenswerteres-muenster/ 25./26.9. (ideen bis 31.08.)
+  * https://gobeta.de/veranstaltungen/its-moin-hack/ 30./31.10.
   * https://einsteigen.jetzt/hackathon/
 
 ## News aus Wuppertal?
