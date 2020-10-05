@@ -27,14 +27,14 @@ So können Open Source Projekte auch lokal nochmal Unterstützung erfahren.
 ## Frage & Antwortrunde
 
 * Thema Mitfahren: gibt es eine Kooperation der DB zu Mitfahrbänken im ländlichen Raum?  
--> in Kieler Region passiert da gerade was
+→  in Kieler Region passiert da gerade was
 
 ## Werbeblock
 * Marvin stellt critical mass Idee für den Alltagradler vor: riod.app  
--> wie finden Radfahrer auf ihren Alltagsrouten zusammen um von einem Sammelpunkt bis zum Ziel als Verband mit anderen zu fahren 
+→  wie finden Radfahrer auf ihren Alltagsrouten zusammen um von einem Sammelpunkt bis zum Ziel als Verband mit anderen zu fahren 
 
 * Opener Next: TU Chemnitz, TU Darmstadt, paar Industriegrößen u.a Bahn: geht um Zu-Ab- und Umstiegswege im öffentlichen Verkehr, Thomas Graichen Koordiniert das Vorhaben  
--> NVBW ist ebenfalls Projektpartner davon 
+→  NVBW ist ebenfalls Projektpartner davon 
 
 * Mark von Einfach einsteigen hatte das Projekt ja letztens vorgestellt – die Anmeldung zum Hackathon vom 2. bis 4. Oktober ist jetzt online und sie freuen sich natürlich über Teilnehmende aus unserer Community.  Mehr Infos und Anmeldung gibt's hier: https://einsteigen.jetzt/hackathon/
 
