@@ -5,7 +5,7 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**UP NEXT** 21.10.2020 um 20 Uhr: Vorstellung des DELFI eV mit anschließender Diskussion zum NAP (Nationalen Zugangspunkt)
+**UP NEXT** 04.11.2020 um 20 Uhr: Angefragt: Bertrand Billoud, Kisio, Vorstellung OpenSource Routing Navitia und TransModel. Fallback: Erfahrungen bzgl. der Bereitstellung von eScooter-APIs durch Anbieter
  
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
