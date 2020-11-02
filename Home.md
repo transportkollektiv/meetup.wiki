@@ -5,9 +5,19 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**UP NEXT** 04.11.2020 um 20 Uhr: Angefragt: Bertrand Billoud, Kisio, Vorstellung OpenSource Routing Navitia und TransModel. Fallback: Erfahrungen bzgl. der Bereitstellung von eScooter-APIs durch Anbieter
+**UP NEXT** 04.11.2020 um 20 Uhr: Bertrand Billoud und Wassim Benaïssa, Kisio, Vorstellung Kisio Digital und OpenSource Routing Navitia. Vortrag und Diskussion werden dieses Mal auf Englisch stattfinden. 
  
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
+--
+# Welcome to the German Open Transport Meetup Wiki!
+The Open Transport Meetup aims to connect the (German-speaking) Open Transport community.
+
+We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.systect.de/b/hol-jhh-ovk).
+
+This wiki documents past meetups and gives a short preview what's up next.
+
+**UP NEXT** 4th of November 2020 at 8pm: Bertrand Billoud and Wassim Benaïssa, Kisio, will present Kisio Digital and OpenSource Routing Navitia.  
+ 
 
 
