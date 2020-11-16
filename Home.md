@@ -5,7 +5,7 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**UP NEXT** 04.11.2020 um 20 Uhr: Bertrand Billoud und Wassim Benaïssa, Kisio, Vorstellung Kisio Digital und OpenSource Routing Navitia. Vortrag und Diskussion werden dieses Mal auf Englisch stattfinden. 
+**UP NEXT** 18.11.2020 um 20 Uhr: Scooter und Shareplace-Nachbetrachtung
  
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
@@ -17,7 +17,7 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT** 4th of November 2020 at 8pm: Bertrand Billoud and Wassim Benaïssa, Kisio, will present Kisio Digital and OpenSource Routing Navitia.  
+**UP NEXT** 18th of November 2020 at 8pm: Scooter and Shareplace Review
  
 
 
