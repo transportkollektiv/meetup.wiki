@@ -5,7 +5,7 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**UP NEXT** 18.11.2020 um 20 Uhr: Scooter und Shareplace-Nachbetrachtung
+**UP NEXT** 18.11.2020 um 20 Uhr: GBFS, Sharingsysteme und Daten daraus
  
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
@@ -17,7 +17,7 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT** 18th of November 2020 at 8pm: Scooter and Shareplace Review
+**UP NEXT** 18th of November 2020 at 8pm: GBFS, sharing systems and data
  
 
 
