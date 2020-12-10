@@ -5,7 +5,7 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**UP NEXT** 2.12.2020 um 20 Uhr: Daten und Anwendungen rund um Barrierefreiheit
+**UP NEXT** 16.12.2020 um 20 Uhr: Bikesharing und digitransit, Openbike
  
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
@@ -17,7 +17,7 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT** 2nd of December 2020 at 8pm: Accessibility in public transport (apps and data)
+**UP NEXT** 16th of December 2020 at 8pm: Bikesharing and Digitransit, Openbike (Language will be German)
  
 
 
