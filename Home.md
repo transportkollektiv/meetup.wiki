@@ -5,7 +5,7 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**UP NEXT** 13.01.2021 um 20 Uhr: Transportr.app, Truffi.app: OpenSource Apps zur ÖPNV bzw. intermodalen Reiseplanung
+**UP NEXT** 13.01.2021 um 20 Uhr: Transportr.app, Trufi App: OpenSource Apps zur ÖPNV bzw. intermodalen Reiseplanung
  
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
