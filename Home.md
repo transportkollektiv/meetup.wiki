@@ -17,7 +17,7 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT** 13th of January 2021 at 8pm: Transportr.app, Truffi.app: OpenSource Apps zur ÖPNV bzw. intermodalen Reiseplanung (Language will be German)
+**UP NEXT** 27th of January 2021 at 8pm: "Matrix - Protokoll der vernetzten Mobilität?" (Yan + Flo) (Language will be German)
  
 
 
