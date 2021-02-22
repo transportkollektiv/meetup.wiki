@@ -5,8 +5,7 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**UP NEXT** 10.02.2021 um 20 Uhr: "(indoor) Positionsbestimmung
-mit WLAN und Bluetooth" (@ubahnverleih) sowie " Indoor-Mapping, -Navigation  und -Positionierung" (Thomas Graichen) 
+**UP NEXT** 24.02.2021 um 20 Uhr: "Auslastung von Fahrzeugen im ÖPNV" (Details siehe [Pad](https://hackmd.okfn.de/opentransportmeetup))
  
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
@@ -18,8 +17,7 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT** 10th of February 2021 at 8pm: "(indoor) Positionsbestimmung
-mit WLAN und Bluetooth" (@ubahnverleih) sowie " Indoor-Mapping, -Navigation  und -Positionierung" (Thomas Graichen) (presentations will be held in German)
+**UP NEXT** 24th of February 2021 at 8pm: "Auslastung von Fahrzeugen im ÖPNV"
  
 
 
