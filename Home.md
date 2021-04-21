@@ -5,16 +5,11 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**UP NEXT** 07.04.2021 um 20 Uhr: 
-* OpenData/OpenSource-Fahrrad Projekte
-  * [SimRa](https://www.tagesschau.de/inland/gesellschaft/fahrrad-app-101.html) (David Bermbach)
-  * [OpenBikeSensor](http://open-bike-sensor.com) (Reinhard Otter) 
-  * [heatview.de](https://heatview.de) (Holger Bruch)
-    * Destatis Unfallatlas / Clusteranalyse
-    * MOVEBIS/STADTRADELN - Daten und Auswertungen
-    * Verwarnungen/Bußgelder, Abgleich weg.li-Anzeigen
-  * [CommonsBooking](https://commonsbooking.org/) (Christian Wenzel / Christoph Voigt)
-  * [openbikebox.de](https://openbikebox.de) (Ernesto Ruge)
+**UP NEXT** 21.04.2021 um 20 Uhr: 
+* OpenData: Portale, Lizenzen, Good practice & Anti-Patterns
+  * Das OpenData-Portal der DB Sebastian Sooth
+  * OpenData Gute und nicht so gute Praxis (Holger Bruch)
+  * Lizenz-Modelle (Stefan Kaufmann)
  
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
@@ -26,7 +21,7 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT** open source/open data cycling projects on 07th of April (in German)
+**UP NEXT** open data / portals / licenses on 21th of April (in German)
  
 
 
