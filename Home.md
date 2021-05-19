@@ -5,12 +5,10 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**UP NEXT** 21.04.2021 um 20 Uhr: 
-* OpenData: Portale, Lizenzen, Good practice & Anti-Patterns
-  * Das OpenData-Portal der DB Sebastian Sooth
-  * OpenData Gute und nicht so gute Praxis (Holger Bruch)
-  * Lizenz-Modelle (Stefan Kaufmann)
- 
+**UP NEXT** 19.05.2021 um 20 Uhr: 
+* Suzanne Hoadley, POLIS: EU directive and activities (presentation in English)
+* Datenraum Mobilität (Wolfgang Inniger, Fraunhofer IML)
+
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
 --
@@ -21,7 +19,8 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT** open data / portals / licenses on 21th of April (in German)
- 
+**UP NEXT** May, 19th, 20:00 CEST 
+* Suzanne Hoadley, POLIS: EU directive and activities (presentation in English)
+* Datenraum Mobilität (Wolfgang Inniger, Fraunhofer IML) (presentation in German)
 
 
