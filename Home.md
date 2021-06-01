@@ -5,9 +5,10 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**UP NEXT** 19.05.2021 um 20 Uhr: 
-* Suzanne Hoadley, POLIS: EU directive and activities (presentation in English)
-* Datenraum Mobilität (Wolfgang Inniger, Fraunhofer IML)
+**UP NEXT** 02.06.2021 um 20 Uhr: 
+* Willkommen und Aublick (Holger)
+* [dede](https://dedriver.org/) (Stefan Begerad)
+* hafas-gtfs-rt-feed (Jannis)
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
@@ -19,8 +20,9 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT** May, 19th, 20:00 CEST 
-* Suzanne Hoadley, POLIS: EU directive and activities (presentation in English)
-* Datenraum Mobilität (Wolfgang Inniger, Fraunhofer IML) (presentation in German)
+**UP NEXT** June, 2nd, 20:00 CEST (will be held in German)
+* [dede](https://dedriver.org/) (Stefan Begerad)
+* hafas-gtfs-rt-feed (Jannis)
+
 
 
