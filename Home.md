@@ -6,8 +6,10 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
 **UP NEXT** 16.06.2021 um 20 Uhr: 
+* Das Fahrplantool für (Bürger-)Busverkehre: Mit Leichtigkeit in die Elektronische Fahrplanauskunft“
+Dr. Benedikt Krams von der Firma Match Rider aus Heidelberg wird ein cloudbasiertes Tool vorstellen, das es ehrenamtlich organisierten Verkehren sowie kleinen und mittelständischen Verkehrsunternehmen auf einfachste Weise ermöglicht, ohne tiefe Vorkenntnisse Fahrplandaten für die elektronische Fahrplanauskunft (EFA) zu erstellen. (Dr. Benedikt Krams, MatchRider)
+* Ruftaxi-Integration via GTFS-Flex in OpenTripPlanner2 / Digitransi-UI / stadtnavi (Leonard Ehrenfried)
 * On-Demand-Verkehre, gesellschaftliche & politische Rahmenbedingungen (Dr. Martin Schiefelbusch, NVBW)
-* Weitere Referent:innen angefragt
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
