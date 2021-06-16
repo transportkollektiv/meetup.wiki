@@ -7,9 +7,9 @@ Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick
 
 **UP NEXT** 16.06.2021 um 20 Uhr: 
 * Das Fahrplantool für (Bürger-)Busverkehre: Mit Leichtigkeit in die Elektronische Fahrplanauskunft“
-Dr. Benedikt Krams von der Firma Match Rider aus Heidelberg wird ein cloudbasiertes Tool vorstellen, das es ehrenamtlich organisierten Verkehren sowie kleinen und mittelständischen Verkehrsunternehmen auf einfachste Weise ermöglicht, ohne tiefe Vorkenntnisse Fahrplandaten für die elektronische Fahrplanauskunft (EFA) zu erstellen. (Dr. Benedikt Krams, MatchRider)
-* Ruftaxi-Integration via GTFS-Flex in OpenTripPlanner2 / Digitransi-UI / stadtnavi (Leonard Ehrenfried)
-* On-Demand-Verkehre, gesellschaftliche & politische Rahmenbedingungen (Dr. Martin Schiefelbusch, NVBW)
+Dr. Benedikt Krams von der Firma Match Rider aus Heidelberg wird ein cloudbasiertes Tool vorstellen, das es ehrenamtlich organisierten Verkehren sowie kleinen und mittelständischen Verkehrsunternehmen auf einfachste Weise ermöglicht, ohne tiefe Vorkenntnisse Fahrplandaten für die elektronische Fahrplanauskunft (EFA) zu erstellen. (Dr. Benedikt Krams, [MatchRider](https://www.matchridergo.de))
+* Ruftaxi-Integration via GTFS-Flex in OpenTripPlanner2 / Digitransi-UI / stadtnavi ([Leonard Ehrenfried](https://leonard.io/))
+* On-Demand-Verkehre, planerische und politische Fragen (Dr. Martin Schiefelbusch, [NVBW](https://www.nvbw.de/)))
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
