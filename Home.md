@@ -9,6 +9,8 @@ Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick
 * Welcome
 * OpenDataCam (Valentin Sawadski)
 * nota.ai (Haejin Lee)
+* Carpool Analytics using ToF Sensor (Martin Hovekamp)
+* [Allrad](https://hamburg.bike-and-ride.de), die Bike&Ride Auskunft für Region HH (Holger Bruch)
 * News, announcements, etc.
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
