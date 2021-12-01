@@ -5,13 +5,11 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**UP NEXT** 20.10.2021 um 20 Uhr (Vorträge in Englisch): 
-* Welcome
-* OpenDataCam (Valentin Sawadski)
-* nota.ai (Haejin Lee)
-* Carpool Analytics using ToF Sensor (Martin Hovekamp)
-* [Allrad](https://hamburg.bike-and-ride.de), die Bike&Ride Auskunft für Region HH (Holger Bruch)
-* News, announcements, etc.
+**UP NEXT** 01.12.2021 um 20 Uhr: 
+* Willkommen
+* On Demand Ridepooling, Armin Raupbach, Director Business Intelligence bei CleverShuttle
+* MOTIS Mobilitätsauskunft, Dr. Felix Gündling, Senior Researcher, Algorithm Research Group, TU Darmstadt 
+* Werbeblock
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
@@ -23,10 +21,8 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT** October, 20th, 20:00 CEST (will be held in English)
-
-* Welcome
-* OpenDataCam (Valentin Sawadski)
-* nota.ai (Haejin Lee)
-* News, announcements, etc.
-
+**UP NEXT** December, 01th, 20:00 CEST (will be held in German)
+* Willkommen
+* On Demand Ridepooling, Armin Raupbach, Director Business Intelligence bei CleverShuttle
+* MOTIS Mobilitätsauskunft, Dr. Felix Gündling, Senior Researcher, Algorithm Research Group, TU Darmstadt 
+* Werbeblock
