@@ -5,9 +5,9 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**UP NEXT** 12.01.2022 um 20 Uhr: 
+**UP NEXT** 26.01.2022 um 20 Uhr: 
 * Willkommen
-* Jon Worth: Nachtzüge in Deutschland und Europa. Hintergründe, Entwicklungen, Planungen
+* Wolfang Schroeder, NVBW: Übersicht über EU-SPIRIT geben – (technische und organisatorische) Funktionsweise, Partner, aktueller Stand… 
 * Werbeblock
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
@@ -20,7 +20,7 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT** January, 12th, 20:00 CET (will be held in German)
+**UP NEXT** January, 26, 20:00 CET (will be held in German)
 * Willkommen
-* Jon Worth: Nachtzüge in Deutschland und Europa. Hintergründe, Entwicklungen, Planungen
+* Wolfang Schroeder, NVBW: Übersicht über EU-SPIRIT geben – (technische und organisatorische) Funktionsweise, Partner, aktueller Stand… 
 * Werbeblock
