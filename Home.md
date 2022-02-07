@@ -1,4 +1,8 @@
-# Willkommen zum Open Transport Meetup Wiki!  
+
+
+# Willkommen zum Open Transport Meetup Wiki!
+
+![Teaser OpenTransportMeetup Virtuell](https://data.mfdz.de/img/otmv.jpg)
 Das Open Transport Meetup vernetzt Interessierte rund ums Thema Open Data und Mobilität, allen voran zur Verbesserung des öffentlichen Nahverkehrs.
 
 Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue Button - hier klicken für Einwahl](https://meet.systect.de/b/hol-jhh-ovk) statt. 
