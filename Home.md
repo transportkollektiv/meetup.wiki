@@ -11,7 +11,7 @@ Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick
 
 **UP NEXT** 23.02.2022 um 20 Uhr: 
 * Welcome / Willkommen 
-* Dustin Carlino: [A/B Street](https://github.com/a-b-street/abstreet), Transportation planning and traffic simulation software for creating cities friendlier to walking, biking, and public transit
+* Dustin Carlino: [A/B Street](https://github.com/a-b-street/abstreet), Transportation planning and traffic simulation software for creating cities friendlier to walking, biking, and public transit ([slides](https://docs.google.com/presentation/d/1hcaRL7guN4vnP7--Y5e92kC4GwXe7LyI1HdNSp3e9Tc/edit#slide=id.g1163138713d_0_274))
 * Michael Behrisch (DLR): [Eclipse SUMO](https://www.eclipse.org/sumo/) (Simulation of Urban MObility), an open source, highly portable, microscopic and continuous multi-modal traffic simulation package designed to handle large networks
 
  
