@@ -1,5 +1,3 @@
-
-
 # Willkommen zum Open Transport Meetup Wiki!
 
 ![Teaser OpenTransportMeetup Virtuell](https://data.mfdz.de/img/otmv.jpg)
@@ -9,13 +7,10 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**UP NEXT** 23.02.2022 um 20 Uhr: 
-* Welcome / Willkommen 
-* Dustin Carlino: [A/B Street](https://github.com/a-b-street/abstreet), Transportation planning and traffic simulation software for creating cities friendlier to walking, biking, and public transit ([slides](https://docs.google.com/presentation/d/1hcaRL7guN4vnP7--Y5e92kC4GwXe7LyI1HdNSp3e9Tc/edit#slide=id.g1163138713d_0_274))
-* Michael Behrisch (DLR): [Eclipse SUMO](https://www.eclipse.org/sumo/) (Simulation of Urban MObility), an open source, highly portable, microscopic and continuous multi-modal traffic simulation package designed to handle large networks
-
- 
-* Werbeblock / advertisements
+**UP NEXT** 10.03.2022 um 20 Uhr: 
+* Willkommen 
+* Henriette Litta (OKF): Bericht aus dem baden-württembergischen Mobilitätsbereit / Diskussion zu aktuellen Fragen zu offenen Mobilitätsdaten
+* Werbeblock
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
@@ -27,9 +22,8 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT** February, 23rd, 20:00 CET (will be held (at least partly) in English)
-* Welcome / Willkommen
-* Dustin Carlino: [A/B Street](https://github.com/a-b-street/abstreet), Transportation planning and traffic simulation software for creating cities friendlier to walking, biking, and public transit
-* Michael Behrisch (DLR): [Eclipse SUMO](https://www.eclipse.org/sumo/) (Simulation of Urban MObility), an open source, highly portable, microscopic and continuous multi-modal traffic simulation package designed to handle large networks
-
+**UP NEXT** March, 10th, 20:00 CET (will be held German)
+* Welcome
+* Henriette Litta (OKF): Bericht aus dem baden-württembergischen Mobilitätsbereit / Diskussion zu aktuellen Fragen zu offenen Mobilitätsdaten
+* Advertisements
  
