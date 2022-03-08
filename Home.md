@@ -7,7 +7,7 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**UP NEXT** 10.03.2022 um 20 Uhr: 
+**UP NEXT** 09.03.2022 um 20 Uhr: 
 * Willkommen 
 * Henriette Litta (OKF): Bericht aus dem baden-württembergischen Mobilitätsbereit / Diskussion zu aktuellen Fragen zu offenen Mobilitätsdaten
 * Werbeblock
@@ -22,7 +22,7 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT** March, 10th, 20:00 CET (will be held German)
+**UP NEXT** March, 9th, 20:00 CET (will be held German)
 * Welcome
 * Henriette Litta (OKF): Bericht aus dem baden-württembergischen Mobilitätsbereit / Diskussion zu aktuellen Fragen zu offenen Mobilitätsdaten
 * Advertisements
