@@ -7,9 +7,9 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**UP NEXT** 23.03.2022 um 20 Uhr: 
+**UP NEXT** 06.04.2022 um 20 Uhr: 
 * Willkommen 
-* Paul Bossauer (Hochschule Bonn-Rhein-Sieg): [MIAAS - Mobility Intelligence as a Service](https://miaas.de)
+* Thorben von [Linie Plus](https://linieplus.de): Linie Plus ist ein ehrenamtliches Projekt, bei dem man Vorschläge zur Verbesserung des ÖPNV einreichen und diskutieren kann. Die Vorschläge müssen in eine Karte eingezeichnet und textlich begründet werden. Dadurch sollen sie sehr anschaulich werden.
 * Werbeblock
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
@@ -22,8 +22,8 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT** March, 9th, 20:00 CET (will be held German)
+**UP NEXT** April, 6th, 20:00 CET (will be held German)
 * Welcome
-* Paul Bossauer (Hochschule Bonn-Rhein-Sieg): [MIAAS - Mobility Intelligence as a Service](https://miaas.de)
+* Linie Plus
 * Advertisements
  
