@@ -7,10 +7,14 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**UP NEXT** 20.04.2022 um 20 Uhr: 
+**UP NEXT** 01.06.2022 um 20 Uhr:  Eine kurze Motivation, warum GraphQL gut für Mobilitätsschnittstellen ist - Gerd Castan
+Einwahl über/access via https://meet.systect.de/b/hol-jhh-ovk
+
+### Agenda
 * Willkommen 
-* Ernesto ([binary butterfly GmbH](https://binary-butterfly.de) und [Open Knowdledge Foundation](https://okfn.de)) stellt Hintergründe der E-Auto-Ladeinfrastruktur vor. Themen werden v.a. Marktakteure und Verordnungen, technische Grundlagen (z.B. Stecker) und Daten-Standards, Eichrecht, Energienetze sowie Zugang via App, RFID und Giro- / Kreditkarte sein.
+* GraphQL für Mobilitätsschnittstellen
 * Werbeblock
+
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
@@ -22,8 +26,8 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT** April, 20th, 20:00 CET (will be held German)
+**UP NEXT** June, 1st, 20:00 CET (will be held German)
 * Welcome
-* eCharging (in German, see above
+* GraphQL für Mobilitätsschnittstellen (in German, see above)
 * Advertisements
  
