@@ -7,11 +7,13 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**UP NEXT** 15.06.2022 um 20 Uhr:  Offener Austausch
+**UP NEXT** 29.06.2022 um 20 Uhr: CarSharing
 
 ### Agenda
 * Willkommen 
-* Offener Austausch
+* Harald Zielstorff (Cantamen GmbH): [Einheitliche CarSharing-Schnittstelle IXSI](https://ixsi-schnittstelle.de)
+* Saskia Schartow (Kreiswerke Barnim): [BARShare](https://www.barshare.de/) - erfolgreiches CarSharing im ländlichen Raum
+* Fabian Wackermann: dein-carsharing.de - CarSharing in Deutschland
 * Werbeblock
 
 
@@ -25,8 +27,10 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT** June, 15th, 20:00 CET (will be held German)
-* Welcome
-* Open exchange
+**UP NEXT** June, 29th, 20:00 CET (will be held German)
+* Welcome 
+* Harald Zielstorff (Cantamen GmbH): [Einheitliche CarSharing-Schnittstelle IXSI](https://ixsi-schnittstelle.de)
+* Saskia Schartow (Kreiswerke Barnim): [BARShare](https://www.barshare.de/) - erfolgreiches CarSharing im ländlichen Raum
+* Fabian Wackermann: dein-carsharing.de - CarSharing in Deutschland
 * Advertisements
  
