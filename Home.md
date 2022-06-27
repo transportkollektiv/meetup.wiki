@@ -11,7 +11,7 @@ Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick
 
 ### Agenda
 * Willkommen 
-* Harald Zielstorff (Cantamen GmbH): [Einheitliche CarSharing-Schnittstelle IXSI](https://ixsi-schnittstelle.de)
+* ~~Harald Zielstorff (Cantamen GmbH): [Einheitliche CarSharing-Schnittstelle IXSI](https://ixsi-schnittstelle.de)~~ muss krankheitsbedingt kurzfristig entfallen
 * Saskia Schartow (Kreiswerke Barnim): [BARShare](https://www.barshare.de/) - erfolgreiches CarSharing im ländlichen Raum
 * Fabian Wackermann: dein-carsharing.de - CarSharing in Deutschland
 * Werbeblock
