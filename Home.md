@@ -7,7 +7,7 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**UP NEXT** 05.10.2022, 20:00 - 21:30 HUST4MaaS
+**UP NEXT** 05.10.2022, 20:00 - 21:30 HUSST4MaaS
 
 ### Agenda
 * Willkommen / Welcome
