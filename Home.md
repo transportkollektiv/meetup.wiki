@@ -7,12 +7,14 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**UP NEXT** 21.09.2022 um 20 Uhr: TOMP-API (In English)
+**UP NEXT** 05.10.2022, 20:00 - 21:30 HUST4MaaS
 
+### Agenda
 * Willkommen / Welcome
-* [Edwin van den Belt](https://www.linkedin.com/in/edwinvandenbelt/): [TOMP-API - Transport Operator Mobility-as-a-service Provider API](https://github.com/TOMP-WG/TOMP-API)
+* [Andreas Helferich](https://www.linkedin.com/in/andreas-helferich-205b2b177/), Michael Schmidt: "HUSST4MaaS: ein offener Standard für Tarif- und Erlösdaten im ÖPNV und seine Erweiterung in Richtung Mobilty as a Service"
 * Werbeblock
 * Offener Austausch
+
 
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
@@ -25,7 +27,8 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT** September, 21st, 20:00 CET TOMP-API (will be held in English)
-* Welcome
-* [Edwin van den Belt](https://www.linkedin.com/in/edwinvandenbelt/): [TOMP-API - Transport Operator Mobility-as-a-service Provider API](https://github.com/TOMP-WG/TOMP-API)
-* Announcements
+**UP NEXT** October, 5th, 20:00 CEST HUST4MaaS (will be held in German)
+* Willkommen / Welcome
+* [Andreas Helferich](https://www.linkedin.com/in/andreas-helferich-205b2b177/), Michael Schmidt: "HUSST4MaaS: ein offener Standard für Tarif- und Erlösdaten im ÖPNV und seine Erweiterung in Richtung Mobilty as a Service"
+* Werbeblock
+* Offener Austausch
