@@ -11,7 +11,7 @@ Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick
 
 ### Agenda
 * Willkommen / Welcome
-* [Simone Markl](https://www.linkedin.com/in/simone-markl-46b5401a2/): [#BiciBus](https://www.bicibus.de/) - gemeinsam mit dem Rad zu Schule
+* [Simone Markl](https://www.linkedin.com/in/simone-markl-46b5401a2/): Der [#BiciBus](https://www.bicibus.de/) - Mit dem Fahrrad zur Schule, zur Uni oder zur Arbeit
 * Werbeblock
 * Offener Austausch
 
@@ -28,6 +28,6 @@ This wiki documents past meetups and gives a short preview what's up next.
 
 **UP NEXT** October, 19th, 20:00 CEST BiciBus (will be held in German)
 * Willkommen / Welcome
-* [Simone Markl](https://www.linkedin.com/in/simone-markl-46b5401a2/): [#BiciBus](https://www.bicibus.de/) - gemeinsam mit dem Rad zu Schule
+* [Simone Markl](https://www.linkedin.com/in/simone-markl-46b5401a2/): Der [#BiciBus](https://www.bicibus.de/) - Mit dem Fahrrad zur Schule, zur Uni oder zur Arbeit
 * Werbeblock
 * Offener Austausch
