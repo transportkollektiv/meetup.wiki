@@ -7,11 +7,12 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**UP NEXT** 19.10.2022, 20:00 - 21:30 BiciBus
+**UP NEXT** 02.11.2022, 20:00 Uhr - 21:30 Uhr: **Rette Deinen Nahverkehr**
 
 ### Agenda
 * Willkommen / Welcome
-* [Simone Markl](https://www.linkedin.com/in/simone-markl-46b5401a2/): Der [#BiciBus](https://www.bicibus.de/) - Mit dem Fahrrad zur Schule, zur Uni oder zur Arbeit
+* [Rette Deinen Nahverkehr](https://rettedeinennahverkehr.de)  - Historie und Erreichtes
+* Austausch zur Fortführung
 * Werbeblock
 * Offener Austausch
 
@@ -26,8 +27,5 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT** October, 19th, 20:00 CEST BiciBus (will be held in German)
-* Willkommen / Welcome
-* [Simone Markl](https://www.linkedin.com/in/simone-markl-46b5401a2/): Der [#BiciBus](https://www.bicibus.de/) - Mit dem Fahrrad zur Schule, zur Uni oder zur Arbeit
-* Werbeblock
-* Offener Austausch
+**UP NEXT** November, 2nd, 20:00 CET **Rette Deinen Nahverkehr** (will be held in German)
+Agenda: See above
