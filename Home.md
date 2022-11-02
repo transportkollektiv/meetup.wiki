@@ -7,13 +7,13 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**UP NEXT** 02.11.2022, 20:00 Uhr - 21:30 Uhr: **Rette Deinen Nahverkehr**
+**UP NEXT** 02.11.2022, 20:00 Uhr - 21:30 Uhr: **Offener Austausch**
 
 ### Agenda
 * Willkommen / Welcome
-* [Rette Deinen Nahverkehr](https://rettedeinennahverkehr.de)  - Historie und Erreichtes
-* Austausch zur Fortführung
+* Offener Austausch ([Rette Deinen Nahverkehr](https://rettedeinennahverkehr.de) muss leider verschoben werden)
 * Werbeblock
+  * 16.11. im OpenTransportMeetup: RadVIS BW - Die RadVerkehrsInfrastrukturSystem Baden-Württemberg (Lianen Slotboom, VM BW)
 * Offener Austausch
 
 
@@ -27,5 +27,5 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT** November, 2nd, 20:00 CET **Rette Deinen Nahverkehr** (will be held in German)
+**UP NEXT** November, 2nd, 20:00 CET **Open Exchange** (will be held in German)
 Agenda: See above
