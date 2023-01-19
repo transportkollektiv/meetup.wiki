@@ -7,13 +7,14 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**UP NEXT** 16.11.2022, 20:00 Uhr - 21:30 Uhr: **RadVIS BW**
+**UP NEXT** 25.01.2032, 20:00 Uhr - 21:30 Uhr: vrstl. offener Austausch
 
 ### Agenda
 * Willkommen
-* Lisanne Slotboom (VM BW): RadVIS-BW - Das Radverkehrs-Infrastruktur-System Baden-Württemberg
-* Werbeblock
 * Offener Austausch
+* Werbeblock
+
+Nächster Termin am 8.2.2023: [Tom Erik Støwer](https://github.com/testower) (Entur): [Lamassu](https://github.com/entur/lamassu) - The mobility data aggregation service based on GBFSv2.2
 
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
@@ -26,5 +27,5 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT** November, 16th, 20:00 CET **RadVIS BW** (will be held in German)
+**UP NEXT** January, 25th, 20:00 CET (will be held in German)
 Agenda: See above
