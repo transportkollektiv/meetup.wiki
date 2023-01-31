@@ -7,15 +7,14 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**UP NEXT** 25.01.2032, 20:00 Uhr - 21:30 Uhr: vrstl. offener Austausch
+**UP NEXT** 08.02.2032, 20:00 Uhr - 21:30 Uhr: vrstl. offener Austausch
 
 ### Agenda
 * Willkommen
 * Offener Austausch
 * Werbeblock
 
-Nächster Termin am 8.2.2023: [Tom Erik Støwer](https://github.com/testower) (Entur): [Lamassu](https://github.com/entur/lamassu) - The mobility data aggregation service based on GBFSv2.2
-
+Der ursprünglich für den 8.2.2023 gplante Vortrag: [Tom Erik Støwer](https://github.com/testower) (Entur): [Lamassu](https://github.com/entur/lamassu) - The mobility data aggregation service based on GBFSv2.2 muss leider verschoben werden, neuer Termin wird angekündigt.
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
@@ -27,5 +26,5 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT** January, 25th, 20:00 CET (will be held in German)
+**UP NEXT** February, 8th, 20:00 CET (will be held in German)
 Agenda: See above
