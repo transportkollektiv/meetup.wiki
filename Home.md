@@ -7,14 +7,12 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**UP NEXT** 22.02.2023, 20:00 Uhr - 21:30 Uhr: Federated Fleet Disposition
+**UP NEXT** 08.03.2023, 20:00 Uhr - 21:30 Uhr: Entur's mobility data aggregation service [Lamassu](https://github.com/entur/lamassu)
 
 ### Agenda
-* Willkommen
-* Clemens Grün: Federated Fleet Disposition: *Ziel ist eine federierte, dezentrale Alternative zu Taxizentralen und zentralisierten Diensten wie FreeNow und Uber zu schaffen. Und zugleich eine Tourenvermittlungs-Software, die durch geringe Anpassungen auch für Bürgerbusse und Mitfahrzentralen, für Delivery-Dienste und klassische Kurierfahrten nutzbar gemacht werden kann. Das Ganze OpenSource und trotzdem mit Geschäftsmodell, das die Weiterentwicklung und Diversifizierung tragen soll.*
-* Werbeblock
-
-Der ursprünglich für den 8.2.2023 geplante Vortrag: [Tom Erik Støwer](https://github.com/testower) (Entur): [Lamassu](https://github.com/entur/lamassu) - The mobility data aggregation service based on GBFSv2.2 findet nun am 8.3. statt.
+* Welcome
+* [Tom Erik Støwer](https://github.com/testower) (Entur): [Lamassu](https://github.com/entur/lamassu) - The mobility data aggregation service based on GBFSv2.2
+* Announcements & Open Discussion
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
@@ -26,5 +24,5 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT** February, 22nd, 20:00 CET (will be held in German)
+**UP NEXT** March, 8th, 20:00 CET (will be held in English)
 Agenda: See above
