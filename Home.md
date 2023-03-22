@@ -7,15 +7,18 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### **Nächstes OTM** 22.03.2023, 20:00 Uhr - 21:30 Uhr: Robin: [traines.eu](https://traines.eu)
+### **Nächstes OTM** 05.04.2023, 20:00 Uhr - 21:30 Uhr: Tim Holthaus et al: Reisezeitmodellierung/ Routenwahl und Netzgestaltung
 
 Einwahl über/access via https://meet.systect.de/b/hol-jhh-ovk
 
 * Willkommen
-* Robin: [traines.eu](https://traines.eu)
-Reisen mit öffentlichem Nah- und Fernverkehr von A nach B in einem Bildfahrplan/Zeit-Weg-Diagramm darstellen, um bei der Planung und während der Fahrt einen besseren Überblick über alternative Umstiege und Verbindungen zu erhalten als mit herkömmlichen Fahrplanauskünften. Stochastisches Routing, d.h. Routing, das Verspätungsverteilungen, Anschlusssicherheiten und im Fall eines verpassten Anschlusses mögliche alternative Routen berücksichtigt, um die statistisch gesehen "besten" Routen vorzuschlagen. Dafür Sammeln von Verspätungsdaten über alle Verkehrsträger, um die erforderlichen Verspätungsverteilungen abzuleiten.
-https://tespace.traines.eu/ – https://github.com/traines-source/time-space-train-planner
-http://stats.traines.eu/ – https://github.com/traines-source/public-transport-statistics
+* Tim Holthaus, Marian Schlott und Florian Groß (Uni Wuppertal):
+  * Reisezeitmodellierung/ Routenwahl und Netzgestaltung
+    * Motorisierter Individualverkehr/ Schwerverkehr
+    * Öffentlicher Personennahverkehr
+    * Radverkehr
+    * Fußverkehr
+  * Kurzer Überblick über Studiengang Verkehrswirtschaftsingenieurwesen der Uni Wuppertal
 * Werbeblock
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
@@ -28,5 +31,5 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT** March, 22nd, 20:00 CET (will be held in German)
+**UP NEXT** April, 5th, 20:00 CET (will be held in German)
 Agenda: See above
