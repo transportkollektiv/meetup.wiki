@@ -12,7 +12,7 @@ Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick
 Einwahl über/access via https://meet.systect.de/b/hol-jhh-ovk
 
 * Willkommen
-* Offener Austausch
+* Offener Austausch, unter anderem zu [SPARQL](https://de.wikipedia.org/wiki/SPARQL)/[Wikidata](https://wikidata.org/)
 * Werbeblock
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
