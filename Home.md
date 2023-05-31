@@ -7,12 +7,18 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### **Nächstes OTM** 17.05.2023, 20:00 Uhr - 21:30 Uhr: Offener Austausch
+### **Nächstes OTM** 31.05.2023, 20:00 Uhr - 21:30 Uhr: Offener Austausch
 
 Einwahl über/access via https://meet.systect.de/b/hol-jhh-ovk
 
 * Willkommen
-* Offener Austausch, unter anderem zu [SPARQL](https://de.wikipedia.org/wiki/SPARQL)/[Wikidata](https://wikidata.org/)
+* Offener Austausch 
+* Werbeblock
+
+### Vorankündigung 14.06.2023, 20:00 - 21:30 Uhr: transport.gouv.data.fr
+
+* Welcome
+* Antonine Augustini: transport.gouv.data.fr - The French National Access Point / Open Data Portal for Mobility Data
 * Werbeblock
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
@@ -25,5 +31,5 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT** May, 17th, 20:00 CET (will be held in German)
+**UP NEXT** May, 31st, 20:00 CET (will be held in German)
 Agenda: See above
