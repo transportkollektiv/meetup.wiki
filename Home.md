@@ -12,7 +12,9 @@ Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick
 Einwahl über/access via https://meet.systect.de/b/hol-jhh-ovk
 
 * Welcome
-* Antoine Augustini: transport.gouv.data.fr - The French National Access Point / Open Data Portal for Mobility Data
+* Antoine Augustini: transport.gouv.data.fr - The French National Access Point / Open Data Portal for Mobility Data. 
+  
+  Antoine Augusti, Tech Lead @ [transport.data.gouv.fr](http://transport.data.gouv.fr/), will present the French National Access Point for transport data: what it is, what kind of data we can find, how they work with cities, regions and companies. He will talk about their use of open source tools.
 * Werbeblock
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
