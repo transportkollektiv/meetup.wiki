@@ -7,14 +7,17 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### **Nächstes OTM** 28.06.2023, 20:00 - 21:30 Uhr: Hochschule Rhein-Sieg: OMI: Open Mobility Infrastructure
+### **Nächstes OTM** 28.06.2023, 20:00 - 21:30 Uhr: Hochschule Rhein-Sieg: OMI: Open Mobility Infrastructure / NRW.Mobidrom: Verkehr.NRW
 
 Einwahl über/access via https://meet.systect.de/b/hol-jhh-ovk
 
+Online 28.06.2023, 20:00 - 21:30 Uhr: Hochschule Rhein-Sieg: OMI: Offene Mobilitätsinfrastruktur / NRW.Mobidrom
+
 * Willkommen
-* Paul Bossauer und Team: [OMI: Open Mobility Infrastructure](https://www.h-brs.de/en/omi)
-* evtl. (angefragt): Mobidrome NRW
-* Werbeblock
+* Kalvin Kroth (Hochschule Rhein-Sieg), Impulsvortrag: OMI - Offene Mobilitätsinfrastruktur 
+  Erste Erkenntnisse aus der Entwicklung eines Mobilitätassistenten für intermodale Mobilität. Die Hochschule Bonn-Rhein-Sieg präsentiert eine Demo der aktuellen Entwicklungen und freut sich auf spannende Diskussionen und Feedback.
+
+* Impulsvortrag: NRW.Mobidrom & Verkehr.NRW
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
