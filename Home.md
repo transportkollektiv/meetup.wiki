@@ -7,17 +7,16 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### **Nächstes OTM** 28.06.2023, 20:00 - 21:30 Uhr: Hochschule Rhein-Sieg: OMI: Open Mobility Infrastructure / NRW.Mobidrom: Verkehr.NRW
+### **Nächstes OTM** 12.07.2023, 20:00 - 21:30 Uhr: ParkenDD / ParkAPI / DATEX2 & Mobilithek
 
 Einwahl über/access via https://meet.systect.de/b/hol-jhh-ovk
 
-Online 28.06.2023, 20:00 - 21:30 Uhr: Hochschule Rhein-Sieg: OMI: Offene Mobilitätsinfrastruktur / NRW.Mobidrom
+Online 12.07.2023, 20:00 - 21:30 Uhr: ParkenDD / ParkAPI / DATEX2 & Mobilithek
 
 * Willkommen
-* Kalvin Kroth (Hochschule Rhein-Sieg), Impulsvortrag: OMI - Offene Mobilitätsinfrastruktur 
-  Erste Erkenntnisse aus der Entwicklung eines Mobilitätassistenten für intermodale Mobilität. Die Hochschule Bonn-Rhein-Sieg präsentiert eine Demo der aktuellen Entwicklungen und freut sich auf spannende Diskussionen und Feedback.
-
-* Impulsvortrag: NRW.Mobidrom & Verkehr.NRW
+* [ParkenDD / ParkAPI](https://github.com/ParkenDD/ParkAPI2) - der offene Community-Standard für Parkdaten (Johannes Kliemann)
+* DATEX2 ParkingPublications und die Mobilithek - das Kontrastprogramm (Holger Bruch)
+* Werbeblock
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
@@ -29,5 +28,5 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT** June, 28th, 20:00 CET (will be held in German)
+**UP NEXT** July, 12th, 20:00 CET (will be held in German)
 Agenda: See above
