@@ -7,18 +7,15 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### **Nächstes OTM** 12.07.2023, 20:00 - 21:30 Uhr: Parkdaten mit ParkenDD / ParkAPI vs DATEXII & Mobilithek
+### **Nächstes OTM** 26.07.2023, 20:00 - 21:30 Uhr: OSM Public Transport Focus: OSM Relatify, PT QA with PTNA, GTFS/OSM-Stop Matching
 
 Einwahl über/access via https://meet.systect.de/b/hol-jhh-ovk
 
-Online 12.07.2023, 20:00 - 21:30 Uhr: ParkenDD / ParkAPI vs DATEXII & Mobilithek
-
-* Willkommen
-* [ParkenDD / ParkAPI](https://github.com/ParkenDD/ParkAPI2) - der offene Community-Standard für Parkdaten (Johannes Kliemann)
-  Seit nunmehr fast 10 Jahren existiert ParkenDD ein OpenData-Projekt mit dem Ziel offene Parkplatzdaten für alle nutzbar zu machen.   Ursprünglich in Dresden gestartet umfasst es mittlerweile Städte in ganz Deutschland und auch anderen europäischen Ländern.
-Zum Abschluss und Neuanfang stellt Johannes das Projekt und seinen Werdegang kurz vor.
-* DATEXII ParkingPublications und die Mobilithek - das Kontrastprogramm (Holger Bruch), Impulsvortrag
-* Werbeblock
+* Welcome
+* [Kamil Monic](https://monicz.dev/) - [OSM Relatify](https://relatify.monicz.dev/) - OpenStreetMap public transport made easy
+* Toni Erdmann: [PTNA](https://ptna.openstreetmap.de) - a [daily analysis](https://ptna.openstreetmap.de/en/statistics.php) of public transport lines mapped in OSM
+* Holger Bruch: Matching Public Transits Stops from (DELFI e.V.) GTFS/Stop-Registry against OpenStreetMap
+* Announcements
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
@@ -30,5 +27,5 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT** July, 12th, 20:00 CET (will be held in German)
+**UP NEXT** July, 26th, 20:00 CEST (will be held in English)
 Agenda: See above
