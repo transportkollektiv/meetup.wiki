@@ -12,7 +12,7 @@ Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick
 Einwahl über/access via https://meet.systect.de/b/hol-jhh-ovk
 
 * Welcome
-* [Kamil Monic](https://monicz.dev/) - [OSM Relatify](https://relatify.monicz.dev/) - OpenStreetMap public transport made easy
+* [Kamil Monicz](https://monicz.dev/) - [OSM Relatify](https://relatify.monicz.dev/) - OpenStreetMap public transport made easy
 * Toni Erdmann: [PTNA](https://ptna.openstreetmap.de) - a [daily analysis](https://ptna.openstreetmap.de/en/statistics.php) of public transport lines mapped in OSM
 * Holger Bruch: Matching Public Transits Stops from (DELFI e.V.) GTFS/Stop-Registry against OpenStreetMap
 * Announcements
@@ -29,7 +29,7 @@ This wiki documents past meetups and gives a short preview what's up next.
 
 **UP NEXT** July, 26th, 20:00 CEST (will be held in English)
 * Welcome
-* [Kamil Monic](https://monicz.dev/) - [OSM Relatify](https://relatify.monicz.dev/) - OpenStreetMap public transport made easy
+* [Kamil Monicz](https://monicz.dev/) - [OSM Relatify](https://relatify.monicz.dev/) - OpenStreetMap public transport made easy
 * Toni Erdmann: [PTNA](https://ptna.openstreetmap.de) - a [daily analysis](https://ptna.openstreetmap.de/en/statistics.php) of public transport lines mapped in OSM
 * Holger Bruch: Matching Public Transits Stops from (DELFI e.V.) GTFS/Stop-Registry against OpenStreetMap
 * Announcements
