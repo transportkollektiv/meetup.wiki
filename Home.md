@@ -7,11 +7,12 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### **Nächstes OTM** 04.10.2023, 20:00 - 21:30 Uhr: Marco F. Gennaro: Aktuelles vom DELFI e.V.
+### **Nächstes OTM** 18.10.2023, 20:00 - 21:30 Uhr: Fahrgemeinschaften intermodal mit dem ÖPNV kombiniert
 
-Einwahl über/access via https://meet.systect.de/b/hol-jhh-ovk
 * Willkommen
-* Marco F. Gennaro: Aktuelles vom DELFI e.V.
+* Frank Gerhard, Sven Domroes: mFund Projekt [mitanand](https://www.mvv-muenchen.de/mvv-und-service/presse/pressemitteilungen/news/detail/news/foerderprojekt-mitanand-von-tum-ride2go-goflux-und-mvv-gestartet/index.html)
+* [Heike Schleussner](https://www.linkedin.com/in/heike-schleussner/), [Felix Gündling](https://www.linkedin.com/in/felixguendling/) mFund Projekt PriMa+ÖV
+* [Holger Bruch](https://www.linkedin.com/in/holger-bruch-3602946/): [Amarillo](https://github.com/mfdz/amarillo/) - Fahrgemeinschaftsangebote im GTFS-Standard bereitstellen
 * Aktuelles & Werbeblock
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
