@@ -7,11 +7,13 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### **Nächstes OTM** 1.11.2023, 20:00 - 21:30 Uhr: Mobilitätsstationen im ländlichen Raum
-* Willkommen
-* [Heike Schleussner](https://www.linkedin.com/in/heike-schleussner/) : Leitfaden - Module für Mobilitätsstationen ([Lausitz-Haltestelle](https://sichtwechsel-zukunft.de/images/Downloads/Leitfaden%20Lausitz-Haltestelle.pdf))
-* [Richard Reider](https://www.linkedin.com/in/richard-reider-525256269/), [Tim Schulz](https://www.linkedin.com/in/tim-schulz-3778a518a/) ([ILM, Otto-von-Guericke-Universität Magdeburg](http://www.ilm.ovgu.de/)): [“SMueR - Mobilitätsstationen im ländlichen Raum”](https://forschung-sachsen-anhalt.de/project/smarte-mobilitaetsstationen-laendliche-25794)
-* Aktuelles & Werbeblock
+### **Nächstes OTM** 15.11.2023, 20:00 - 21:30 Uhr: ENTUR's National StopPlace Registry (Vortrag/Diskussion auf Englisch)
+
+Kurzfristige Umplanung (der Abend zur Nationalen Stelle für Verkehrs- und Mobilitätsdaten wird zeitnah nahgeholt):
+
+* Welcome
+* Johan Wiklund: ENTUR's National StopPlace Registry (NSR)
+* Announcements & open discussion
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
@@ -23,5 +25,7 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT** 20:00 CEST (will be held in German)
-Agenda see above
+**UP NEXT: November 15th, 8:00PM CET ENTUR's National StopPlace Registry** (will be held in English)
+* Welcome
+* Johan Wiklund: ENTUR's National StopPlace Registry (NSR)
+* Announcements & open discussion
