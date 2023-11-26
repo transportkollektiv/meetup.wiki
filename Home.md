@@ -7,13 +7,11 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### **Nächstes OTM** 15.11.2023, 20:00 - 21:30 Uhr: ENTUR's National StopPlace Registry (Vortrag/Diskussion auf Englisch)
+### **Nächstes OTM** 29.11.2023, 20:00 - 21:30 Uhr: Timo Hoffmann: nast - Nationale Stelle Verkehrs- und Mobilitätsdaten
 
-Kurzfristige Umplanung (der Abend zur Nationalen Stelle für Verkehrs- und Mobilitätsdaten wird zeitnah nahgeholt):
-
-* Welcome
-* Johan Wiklund: ENTUR's National StopPlace Registry (NSR)
-* Announcements & open discussion
+* Willkommen
+* Timo Hoffman: [Nationale Stelle für Verkehrs- und Mobilitätsdaten](https://nationalestelleverkehr.de/nast/DE/Home/home_node.html)
+* Ankündigungen & offener Austausch
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
@@ -25,7 +23,4 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT: November 15th, 8:00PM CET ENTUR's National StopPlace Registry** (will be held in English)
-* Welcome
-* Johan Wiklund: ENTUR's National StopPlace Registry (NSR)
-* Announcements & open discussion
+**UP NEXT:** see above (meeting will be held in German language)
