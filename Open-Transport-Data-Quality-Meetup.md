@@ -7,10 +7,12 @@ Regelmäßige Treffen finden (voraussichtlich) in 2-monatlichem Turnus am Montag
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### **Nächstes OTDQM** 27.11.2023, 14:00 - 15:30 Uhr: Auftaktveranstaltung, Motivation und Ausblick 
+### **Nächstes OTDQM** 08.01.2024, 14:00 - 15:30 Uhr: QS-Automatisierung 
 
-* Willkommen & Kennenlernen
-* Holger Bruch, Jannis Redmann, Leonard Ehrenfried: Datenqualität von ÖPV Daten aus der Perspektive von Datennutzenden
+* Willkommen
+* Holger Bruch, Jannis Redmann, Leonard Ehrenfried: Automatisierung von QS-Prüfungen
+* Toni Erdmann: Public Transport-Network-Analyzer
+* Etl. weitere Beitragende (gerne melden bei mir (Holger) melden)
 * Offener Austauch
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportdataqualitymeetup) wird das nächste Meetup geplant
