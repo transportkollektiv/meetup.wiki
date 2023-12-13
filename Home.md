@@ -7,11 +7,12 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### **Nächstes OTM** 29.11.2023, 20:00 - 21:30 Uhr: Timo Hoffmann: nast - Nationale Stelle Verkehrs- und Mobilitätsdaten
+### **Nächstes OTM** 13.12.2023, 20:00 - 21:30 Uhr: Offener Austausch
 
 * Willkommen
-* Timo Hoffman: [Nationale Stelle für Verkehrs- und Mobilitätsdaten](https://nationalestelleverkehr.de/nast/DE/Home/home_node.html)
-* Ankündigungen & offener Austausch
+* Offener Austausch
+* Ankündigungen
+
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
