@@ -7,16 +7,19 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### **Nächstes OTM** 13.12.2023, 20:00 - 21:30 Uhr: Offener Austausch
+### Nächstes OTM: Mittwoch 10.01.2024, 20:00 - 21:30 Uhr: SMILE24 - innovatives ÖPNV-Modellprojekt in der Schleiregion
 
 * Willkommen
-* Offener Austausch
+* [Anthony Armiger II](https://www.linkedin.com/in/anthony-armiger-ii-10a96579/) ([NAH.SH](https://www.nah.sh)): [SMILE24 - innovatives ÖPNV-Modellprojekt in der Schleiregion](https://smile24.nah.sh)
 * Ankündigungen
 
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
---
+
+***
+
+
 # Welcome to the German Open Transport Meetup Wiki!
 The Open Transport Meetup aims to connect the (German-speaking) Open Transport community.
 
