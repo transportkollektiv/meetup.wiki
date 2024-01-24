@@ -7,10 +7,10 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### Nächstes OTM: Mittwoch 24.01.2024, 20:00 - 21:30 Uhr: Prof. Dr. Sommer, Uni Kassel: Welche Kosten verursachen verschiedene Verkehrsmittel wirklich? 
+### Nächstes OTM: Mittwoch 07.02.2024, 20:00 - 21:30 Uhr: Carl Fredlund: Mobility Data
 
 * Willkommen
-* Prof. Dr. Sommer, Uni Kassel: Welche Kosten verursachen verschiedene Verkehrsmittel wirklich?
+* Carl Fredlund: Mobility Data
 * Ankündigungen
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
