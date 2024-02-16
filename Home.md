@@ -7,17 +7,20 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### Nächstes OTM: Mittwoch 07.02.2024, 20:00 - 21:30 Uhr: Carl Fredlund: Mobility Data
+### Nächstes OTM: Mittwoch 21.02.2024, 20:00 - 21:30 Uhr: [Transitous](https://github.com/public-transport/transitous): Europe-wide Transit Routing Transitious / Mobidrom Routing Services
 
-* Willkommen
-* Carl Fredlund: Mobility Data
-* Ankündigungen
+Das Meeting findet in englischer Sprache statt.
+
+* Welcome
+* Volker Krause: [Transitous](https://github.com/public-transport/transitous): Europe-wide Transit Routing using Open GTFS Data and MOTIS
+* Lars Röglin: Mobidrom Routing Services
+* Open discussion, next steps
+* Announcements
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
 
 ***
-
 
 # Welcome to the German Open Transport Meetup Wiki!
 The Open Transport Meetup aims to connect the (German-speaking) Open Transport community.
@@ -26,4 +29,10 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT:** see above (meeting will be held in German language)
+**UP NEXT:** Europe-wide Transit Routing Transitious / Mobidrom Routing Services
+
+* Welcome
+* Volker Krause: [Transitous](https://github.com/public-transport/transitous): Europe-wide Transit Routing using Open GTFS Data and MOTIS
+* Lars Röglin: Mobidrom Routing Services
+* Open discussion, next steps
+* Announcements
