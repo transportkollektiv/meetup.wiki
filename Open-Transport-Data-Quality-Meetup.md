@@ -7,11 +7,10 @@ Regelmäßige Treffen finden (voraussichtlich) in 2-monatlichem Turnus am Montag
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### **Nächstes OTDQM** 19.02.2024, 14:00 - 15:30 Uhr: Feedback- und Fehlerbehebungs-Prozesse
+### **Nächstes OTDQM** 08.04.2024, 14:00 - 15:30 Uhr: Qualität von Haltestellendaten
 
 * Willkommen
-* Fritjov Kinder: Feedbackprozesse und Fehlerbehebung bei der NAH.SH
-* Holger Bruch: Issue Tracker zur Fehlermeldung und -verfolgung
+* Holger Bruch: Fehler in Haltestellendaten / zHV/GTFS-Abgleich mit OpenStreetMap
 * Etl. weitere Beitragende (gerne melden bei mir (Holger) melden)
 * Offener Austauch
 
