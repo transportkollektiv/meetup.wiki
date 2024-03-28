@@ -14,5 +14,8 @@ Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick
 * Etl. weitere Beitragende (gerne melden bei mir (Holger) melden)
 * Offener Austauch
 
+<img width="1647" alt="image" src="https://github.com/transportkollektiv/meetup/assets/2187389/eb79e8cc-fa88-4ac9-8faf-8161e39e86e6">
+Ausblick auf Vortrag von Holger Bruch: Dashboard zur Visualierung der Entwicklung der Qualität von Haltestellen-Daten
+
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportdataqualitymeetup) wird das nächste Meetup geplant
 
