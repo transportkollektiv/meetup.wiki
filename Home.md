@@ -7,16 +7,13 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### Nächstes OTM: Mittwoch 20.03.2024, 20:00 - 21:30 Uhr: Offener Austausch
+### Nächstes OTM: Mittwoch 03.04.2024, 20:00 - 21:30 Uhr: Open Data Hub Südtirol
 
 * Willkommen
-* Offener Austausch zu aktuellen Themen, z.B. OSM, Transitous, GTFS-Alerts
+* Simon Dalvai ([NOI Techpark Südtirol](https://noi.bz.it/de)): Open Data Hub Südtirol. Das Open Data Hub ist eine digitale Plattform, die Start-ups, Unternehmen und Forschungsinstitute bei der Entwicklung digitaler Lösungen auf der Grundlage echter Daten unterstützt. Sie verbindet Daten von verschiedenen Anbietern und macht diese leicht zugänglich.
 * Ankündigungen
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
-
-Ausblick: am **3.4.2024** stellt der [NOI Techpark Südtirol](https://noi.bz.it/de) seinen OpenDataHub vor.
-
 ***
 
 # Welcome to the German Open Transport Meetup Wiki!
