@@ -7,15 +7,14 @@ Regelmäßige Treffen finden (voraussichtlich) in 2-monatlichem Turnus am Montag
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### **Nächstes OTDQM** 08.04.2024, 14:00 - 15:30 Uhr: Qualität von Haltestellendaten
+### **Nächstes OTDQM** 13.05.2024, 14:00 - 15:30 Uhr: Fahrgastinformationen / GTFS-RT Alerts
 
 * Willkommen
-* Holger Bruch: Fehler in Haltestellendaten / zHV/GTFS-Abgleich mit OpenStreetMap
-* Etl. weitere Beitragende (gerne melden bei mir (Holger) melden)
+* Impuls-Vorträge / Kurz-Beiträge von Teilnehmenden z.B. City-Bahn
+* Jannis Redmann: GTFS-RT Alerts - Format und Generierung
+* Holger Bruch: Anreicherung / Post-Prozessierung von GTFS-RT Alerts zur Qualitäts-Verbesserung, Werkzeuge SIRI SX->GTFS-RT Alerts Konvertierung
+* Evtl. weitere Beitragende (gerne melden bei mir (Holger) melden)
 * Offener Austauch
-
-<img width="1647" alt="image" src="https://github.com/transportkollektiv/meetup/assets/2187389/eb79e8cc-fa88-4ac9-8faf-8161e39e86e6">
-Ausblick auf Vortrag von Holger Bruch: Dashboard zur Visualierung der Entwicklung der Qualität von Haltestellen-Daten
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportdataqualitymeetup) wird das nächste Meetup geplant
 
