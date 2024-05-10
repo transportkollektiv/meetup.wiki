@@ -7,10 +7,10 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### Nächstes OTM: Mittwoch 17.04.2024, 20:00 - 21:30 Uhr: OSM-Verkehrswende - Radnetz-Qualität und andere Themen
+### Nächstes OTM: Mittwoch 15.05.2024, 20:00 - 21:30 Uhr: IssueTracking mit Redmine und GTT
 
 * Willkommen
-* Alex Seidel und Tobias Jordans von der OSM Verkehrswendegruppe berichten von ihren Projekten und wie OpenStreetMap zur Verkehrswende beiträgt
+* Daniel Kastl (GeoRepublic): IssueTracking/Mängelmeldung und -verfolgung mit [Redmine](https://www.redmine.org/) und [gtt](https://github.com/gtt-project/redmine_gtt)
 * Ankündigungen
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
