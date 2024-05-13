@@ -7,12 +7,12 @@ Regelmäßige Treffen finden (voraussichtlich) in 2-monatlichem Turnus am Montag
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### **Nächstes OTDQM** 13.05.2024, 14:00 - 15:30 Uhr: Fahrgastinformationen / GTFS-RT Alerts
+### **Nächstes OTDQM** 01.07.2024, 14:00 - 15:30 Uhr: Umsteigebeziehungen / Pathways
 
 * Willkommen
-* Impuls-Vorträge / Kurz-Beiträge von Teilnehmenden z.B. City-Bahn
-* Jannis Redmann: GTFS-RT Alerts - Format und Generierung
-* Holger Bruch: Anreicherung / Post-Prozessierung von GTFS-RT Alerts zur Qualitäts-Verbesserung, Werkzeuge SIRI SX->GTFS-RT Alerts Konvertierung
+* Impuls-Vorträge / Kurz-Beiträge von Teilnehmenden
+* Jannis Redmann / Sozialhelden: GTFS-RT Extensions Pathway-Updates
+* Leonard Ehrenfried: Pathway-Unterstützung OpenTripPlanner
 * Evtl. weitere Beitragende (gerne melden bei mir (Holger) melden)
 * Offener Austauch
 
