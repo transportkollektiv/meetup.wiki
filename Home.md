@@ -7,11 +7,14 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### Nächstes OTM: Mittwoch 12.06.2024, 20:00 - 21:30 Uhr: Predicting the reliability of train journeys
+### Nächstes OTM: Mittwoch 26.06.2024, 20:00 - 21:30 Uhr: Cornelius Schumacher: OpenRail Association
 
 * Willkommen / Welcome
-* Theo - [Bahn-Vorhersage](https://bahnvorhersage.de): Predicting the reliability of train journeys
+* [Cornelius Schumacher](https://www.linkedin.com/in/cschum/): [OpenRail Association](https://openrailassociation.org) - Open Source im Bahnsektor
+
+    Seit Anfang des Jahres ist die OpenRail Association als Non-Profit-Organisation für die Entwicklung von Open-Source-Software im Bahnsektor am Start. Was hat sie vor? Wie funktioniert sie? Und was hat sie bisher schon erreicht? Cornelius Schumacher, der Vorsitzende des Technical Committee, berichtet.
 * Ankündigungen
+
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 ***
