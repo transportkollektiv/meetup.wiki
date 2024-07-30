@@ -7,13 +7,11 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### Nächstes OTM: Mittwoch 26.06.2024, 20:00 - 21:30 Uhr: Cornelius Schumacher: OpenRail Association
+### Nächstes OTM: Mittwoch 07.08.2024, 20:00 - 21:30 Uhr: Tom Erik Støwer: NPlan - ENTUR's schedule editor (in English)
 
-* Willkommen / Welcome
-* [Cornelius Schumacher](https://www.linkedin.com/in/cschum/): [OpenRail Association](https://openrailassociation.org) - Open Source im Bahnsektor
-
-    Seit Anfang des Jahres ist die OpenRail Association als Non-Profit-Organisation für die Entwicklung von Open-Source-Software im Bahnsektor am Start. Was hat sie vor? Wie funktioniert sie? Und was hat sie bisher schon erreicht? Cornelius Schumacher, der Vorsitzende des Technical Committee, berichtet.
-* Ankündigungen
+* Welcome
+* [Tom Erik Støwer](https://www.linkedin.com/in/tomesto/): Nplan: An open source simple timetable editor for scheduled and on-demand services, with NeTEx and potentially GTFS support.
+* Announcements
 
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
@@ -26,4 +24,7 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT:** See above
+**UP NEXT:** Wednesday, 2024-08-07, 8pm - 9:30pm CEST: Tom Erik Støwer: NPlan - ENTUR's schedule editor
+* Welcome
+* [Tom Erik Støwer](https://www.linkedin.com/in/tomesto/): Nplan: An open source simple timetable editor for scheduled and on-demand services, with NeTEx and potentially GTFS support.
+* Announcements
