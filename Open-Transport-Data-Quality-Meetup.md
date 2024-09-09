@@ -1,6 +1,6 @@
 # Willkommen zum Open Transport Data Quality Meetup Wiki!
 
-![Teaser OpenTransportDataQualityMeetup Virtuell](https://data.mfdz.de/img/otdqm.jpg)
+![Teaser OpenTransportDataQualityMeetup Virtuell](https://data.mfdz.de/img/otdqm.jpeg)
 Das Open Transport Data Quality Meetup ist ein Spin Off des OpenTransportMeetup. Es vernetzt Aktive und Interessierte aus der ÖPV-Branche, die sich beruflich oder interessehalber mit der Qualität von ÖPV-Daten beschäftigen, egal ob Datenproduzierende, Datenkonsummierende, Datenaggregierende oder Datenveredelnde. Gemeinsames Ziel ist die Verbesserung des öffentlichen Nahverkehrs.
 
 Regelmäßige Treffen finden (voraussichtlich) in 2-monatlichem Turnus am Montag um 14 Uhr in [Big Blue Button - hier klicken für Einwahl](https://triff.stadtnavi.eu/b/hol-hx8-izn-mmo) statt. (Teilnahme ohne Registrierung)
