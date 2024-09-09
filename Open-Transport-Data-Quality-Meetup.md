@@ -7,12 +7,10 @@ Regelmäßige Treffen finden (voraussichtlich) in 2-monatlichem Turnus am Montag
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### **Nächstes OTDQM** 01.07.2024, 14:00 - 15:30 Uhr: Umsteigebeziehungen / Pathways
+### **Nächstes OTDQM** 16.09.2024, 14:00 - 15:30 Uhr: OnDemand-Verkehre / GTFS-Flex / OpenTripPlanner
 
 * Willkommen
-* Impuls-Vorträge / Kurz-Beiträge von Teilnehmenden
-* Jannis Redmann / Sozialhelden: GTFS-RT Extensions Pathway-Updates
-* Leonard Ehrenfried: Pathway-Unterstützung OpenTripPlanner
+* Leonard Ehrenfried: OnDemand-Verkehre / GTFS-Flex und dessen Unterstützung im OpenTripPlanner
 * Evtl. weitere Beitragende (gerne melden bei mir (Holger) melden)
 * Offener Austauch
 
