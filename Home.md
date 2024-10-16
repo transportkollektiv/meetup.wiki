@@ -7,12 +7,15 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### Nächstes OTM: Mittwoch 04.09.2024, 20:00 - 21:30 Uhr: Julius Tens: NeTEx - a general introduction / modelling railway stations (in English)
+### Aktueller Hinweis: OTM 16.10. fällt kurfristig aus
 
-* Welcome
-* [Julius Tens](https://www.linkedin.com/in/juliustens/): [NeTEx](https://www.netex-cen.eu/) - a general introduction / modelling railway stations
-* Announcements
+### Nächstes OTM: Mittwoch 30.10.2024, 20:00 - 21:30 Uhr: Offener Austausch
 
+* Willkommen
+* Offener Austausch
+* Ankündigungen
+
+Vorankündung: Mittwoch, 11. Dezember wird Joan Liu (MBTA) den dortigen Prozess der Umleitungsplanung vorstellen.
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 ***
@@ -24,7 +27,6 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT: Wednesday, 2024-09-04, 8pm - 9:30pm CEST: Julius Tens: NeTEx - a general introduction / modelling railway stations**
-* Welcome
-* [Julius Tens](https://www.linkedin.com/in/juliustens/): [NeTEx](https://www.netex-cen.eu/) - a general introduction / modelling railway stations
-* Announcements
+**UP NEXT: See above. 
+
+Pre-announcement: on December 11th, Joan Liu MBTA will present MBTA's detour planning 
