@@ -7,12 +7,11 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### Aktueller Hinweis: OTM 16.10. fällt kurfristig aus
 
-### Nächstes OTM: Mittwoch 30.10.2024, 20:00 - 21:30 Uhr: Offener Austausch
+### Nächstes OTM: Mittwoch 13.11.2024, 20:00 - 21:30 Uhr: kat: Trans-Europa-Planer
 
 * Willkommen
-* Offener Austausch
+* [kat](https://krasch.io/): "Mit dem [Trans-Europa-Planer](https://krasch.io/trans-europe-planner/) will ich die Planung komplexer inter-europäischer Zugreisen interaktiver machen. Weniger automatisches Routing, mehr Explorieren, Zusammenklicken, Hin- und Herschieben bis es passt."
 * Ankündigungen
 
 Vorankündung: Mittwoch, 11. Dezember wird Joan Liu (MBTA) den dortigen Prozess der Umleitungsplanung vorstellen.
@@ -27,6 +26,6 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 
 This wiki documents past meetups and gives a short preview what's up next.
 
-**UP NEXT: See above. 
+**UP NEXT**:  See above. 
 
 Pre-announcement: on December 11th, Joan Liu MBTA will present MBTA's detour planning 
