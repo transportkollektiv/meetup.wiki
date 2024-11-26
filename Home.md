@@ -8,10 +8,9 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
 
-### Nächstes OTM: Mittwoch 13.11.2024, 20:00 - 21:30 Uhr: kat: Trans-Europa-Planer
-
+### Nächstes OTM: Mittwoch 2024-11-27: Nachlese DELFI Family & Friends
 * Willkommen
-* [kat](https://krasch.io/): "Mit dem [Trans-Europa-Planer](https://krasch.io/trans-europe-planner/) will ich die Planung komplexer inter-europäischer Zugreisen interaktiver machen. Weniger automatisches Routing, mehr Explorieren, Zusammenklicken, Hin- und Herschieben bis es passt."
+* Berichte und Austausch zur DELFI Family & Friends Veranstaltung am  22.11. 
 * Ankündigungen
 
 Vorankündung: Mittwoch, 11. Dezember wird Joan Liu (MBTA) den dortigen Prozess der Umleitungsplanung vorstellen.
