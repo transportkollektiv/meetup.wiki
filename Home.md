@@ -8,12 +8,18 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
 
-### Nächstes OTM: Mittwoch 2024-11-27: Nachlese DELFI Family & Friends
-* Willkommen
-* Berichte und Austausch zur DELFI Family & Friends Veranstaltung am  22.11. 
-* Ankündigungen
+### Next OTM: Wednesday 2024-12-11: Joan Liu, Emmett McKinney (MBTA): Using Open Source Mapping Libraries in Bus Operations 
+* Welcome
+* Joan Liu, Emmett McKinney (MBTA): Using Open Source Mapping Libraries in Bus Operations 
+* Announcements
 
-Vorankündung: Mittwoch, 11. Dezember wird Joan Liu (MBTA) den dortigen Prozess der Umleitungsplanung vorstellen.
+
+We've all used maps to navigate, whether it's a planned trip or a new trip or a planned trip that ran into some detours. Have you ever wondered what navigation on a bus is like? 
+
+Joan Liu and Emmett McKinney from the Massachusetts Bay Transit Authority (MBTA) present on how the MBTA is using open source to help buses navigate, and the interesting challenges they've run into. Join us for a discussion on what we've uncovered, how we've addressed them, and about using open source in transit.
+
+Joan Liu is formerly the product manager of Skate, the MBTA bus dispatching tool, and managed the project to digitalize detours for operations. Emmett McKinney is the project manager for Bus Technology, currently focusing on deploying onboard bus navigation.
+
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 ***
@@ -26,5 +32,3 @@ We meet biweekly on Wednesdays at 8pm CET via [Big Blue Button](https://meet.sys
 This wiki documents past meetups and gives a short preview what's up next.
 
 **UP NEXT**:  See above. 
-
-Pre-announcement: on December 11th, Joan Liu MBTA will present MBTA's detour planning 
