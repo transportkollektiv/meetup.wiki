@@ -7,18 +7,11 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
+### Nächstes OTM: Mitttwoch, 2025-01-22: Verdrängungsfreie Erweiterung des ÖPNV mit ODM-Verkehr durch Taxis
 
-### Next OTM: Wednesday 2024-12-11: Joan Liu, Emmett McKinney (MBTA): Using Open Source Mapping Libraries in Bus Operations 
-* Welcome
-* Joan Liu, Emmett McKinney (MBTA): Using Open Source Mapping Libraries in Bus Operations 
-* Announcements
-
-
-We've all used maps to navigate, whether it's a planned trip or a new trip or a planned trip that ran into some detours. Have you ever wondered what navigation on a bus is like? 
-
-Joan Liu and Emmett McKinney from the Massachusetts Bay Transit Authority (MBTA) present on how the MBTA is using open source to help buses navigate, and the interesting challenges they've run into. Join us for a discussion on what we've uncovered, how we've addressed them, and about using open source in transit.
-
-Joan Liu is formerly the product manager of Skate, the MBTA bus dispatching tool, and managed the project to digitalize detours for operations. Emmett McKinney is the project manager for Bus Technology, currently focusing on deploying onboard bus navigation.
+#### Vortragende: Moritz Fischer, Felix Gündling
+"Um die zeitliche und räumliche Abdeckung des öffentlichen Verkehrs (ÖV) im ländlichen Raum zu verbessern, wird im Rahmen des PriMa+ÖV Projekts eine Plattform entwickelt, die das Angebot des ÖV mit privaten Mitnahmeangeboten und einem On-Demand-Ridepooling-System erweitert, wobei der On-Demand-Verkehr durch örtliche Taxiunternehmen bereitgestellt wird. Bei der Verbindungssuche in der intermodalen Routing-App MOTIS werden den Fahrgästen Verbindungen angeboten, die teilweise oder vollständig durch On-Demand-Verkehr realisiert sind. Dabei wurde eine neuartiges, kostenbasiertes Widerstandsmodell entwickelt, das erreicht, dass der linienbasierte ÖPNV nicht durch die On-Demand-Angebote kannibalisiert wird. D.h. der On-Demand-Verkehr wird primär auf der ersten und letzten Meile eingesetzt. Reine On-Demand-Verbindungen werden nur angeboten, wenn der liniengebundene ÖPNV auf der Kernstrecke nicht ausreichend vorhanden ist.
+Das Modell wird mittels einer Sammlung von Verbindungsmengen und der jeweils gewünschten Ausgabe des Systems kalibriert. Dadurch können die Aufgabenträger genau definieren, in welchen Situationen der On-Demand-Verkehr eingesetzt werden darf. Somit ist eine Abwägung zwischen der Qualität des Angebots und der Kostenkontrolle möglich. Durch das Einbinden der örtlichen Taxiunternehmen werden diese bereits bestehenden Mobilitätsdienstleister geschützt und enorme Investitionen in neue Verkehrsmittel und hohe Vorhaltekosten vermieden. Das System trägt den hohen Flexibilitätsanforderungen der Taxiunternehmen Rechnung und ermöglicht es dem Anbieter die Verfügbarkeit seiner Fahrzeuge für das On-Demand-Ridepooling-System selbst festzulegen und die Disposition der Fahrten durchzuführen. Die Verfügbarkeit wird vom Routingsystem in einem mehrstufiges Verfahren abgefragt und stellt dadurch für den Fahrgast eine hohe Ergebnisqualität der angebotenen Verbindungen sicher."
 
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
