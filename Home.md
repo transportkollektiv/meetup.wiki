@@ -9,7 +9,7 @@ Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick
 
 ### Next OTM: Wednesday, 2025-02-05, 8pm CET: ENTUR: NeTEx to GTFS conversion via netex-gtfs-converter
 
-#### Presenters: Brede Damen, Vincent Paturet ([Join Meeting via BigBlueButton](https://meet.systect.de/b/hol-jhh-ovk))
+#### Presenters: Brede Dammen, Vincent Paturet ([Join Meeting via BigBlueButton](https://meet.systect.de/b/hol-jhh-ovk))
 
 ENTUR generates GTFS feeds which can be used by third parties from NeTEx Feeds via their open source library [netex-gtfs-converter-java](https://github.com/entur/netex-gtfs-converter-java). Brede and Vicent will give an overview covering organisational and technical aspects.
 
