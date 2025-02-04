@@ -7,9 +7,9 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### Next OTM: Wednesday, 2025-02-05, 8pm CET: ENTUR: NeTEx to GTFS conversion via netex-gtfs-converter
+### Next OTM: Wednesday, 2025-02-05, 8pm CET: ENTUR/MobilityData: NeTEx to GTFS conversion via netex-gtfs-converter
 
-#### Presenters: Brede Dammen, Vincent Paturet ([Join Meeting via BigBlueButton](https://meet.systect.de/b/hol-jhh-ovk))
+#### Presenters: [@Andreas Tryti](https://www.linkedin.com/in/ACoAAAe3dHoB3BgGwbmcjFL0DlxlPs054qY5eh4/) (Entur) and [@Isabelle de Robert](https://www.linkedin.com/in/ACoAAAZKQQwBkCaGcrEn03A1X99YiT1qAw7Tqgg/) (MobilityData) ([Join Meeting via BigBlueButton](https://meet.systect.de/b/hol-jhh-ovk))
 
 ENTUR generates GTFS feeds which can be used by third parties from NeTEx Feeds via their open source library [netex-gtfs-converter-java](https://github.com/entur/netex-gtfs-converter-java). Brede and Vicent will give an overview covering organisational and technical aspects.
 
