@@ -7,14 +7,14 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### Next OTM: Wednesday, 2025-02-05, 8pm CET: ENTUR/MobilityData: NeTEx to GTFS conversion via netex-gtfs-converter
+### Next OTM: Wednesday, 2025-02-19, 8pm CET: Isabelle de Robert: Mobility Database and Canonical GTFS Schedule Validator, Jonah Brüchert and Felix Gündling: transitous
 
-#### Presenters: [@Andreas Tryti](https://www.linkedin.com/in/ACoAAAe3dHoB3BgGwbmcjFL0DlxlPs054qY5eh4/) (Entur) and [@Isabelle de Robert](https://www.linkedin.com/in/ACoAAAZKQQwBkCaGcrEn03A1X99YiT1qAw7Tqgg/) (MobilityData) ([Join Meeting via BigBlueButton](https://meet.systect.de/b/hol-jhh-ovk))
+* Isabelle de Robert: Mobility Database and Canonical GTFS Schedule Validator
+> Join us for a demo of the Mobility Database, a free, open-source platform that makes GTFS data easier to access, analyze, improve, and use. It offers a user-friendly solution that addresses long-standing challenges in GTFS data quality and completeness, improving rider experiences.
+> Through its integration with the Canonical GTFS Schedule Validator, it provides clear, official insights into data quality information - issues preventing the data from being used as intended or missing important information for riders - helping agencies, vendors, and developers speak the same language.
+> We will demo the database’s core features and dig into the GTFS data we have for Germany. With the audience, we will uncover gaps and collaborate to improve coverage. Let’s make transit data work better, together!
 
-ENTUR generates GTFS feeds which can be used by third parties from NeTEx Feeds via their open source library [netex-gtfs-converter-java](https://github.com/entur/netex-gtfs-converter-java). Brede and Vicent will give an overview covering organisational and technical aspects.
-
-From the netex-gtfs-converter-java docs:
-> The library supports out-of-the-box NeTEx datasets that follow the Nordic NeTEx Profile and assumes that the dataset structure and completeness are compatible with the Nordic NeTEx Profile (example: required name on a Line, required DestinationDisplay on the first stop of a JourneyPattern, ...). Supporting other NeTEx profiles is possible by overriding the default conversion process (see Extension points below).
+* Jonah Brüchert, Felix Gündling: Transitous. Retrieving and processing GTFS data from all around the world.
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 ***
