@@ -7,10 +7,10 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### Nächstes OTM: 05.03.2025, 20h CET: Offener Austausch, auch mit Movers des Mobilitätscampus Klein-Glien
+### Nächstes OTM: 02.04.2025, 20h CET: POSMO Coop: VelObserver - Route, Ride, Rate, Repeat! 
 
 * Willkommen
-* Offener Austausch, Themenvorschläge im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup)
+* [POSMO Coop](https://posmo.coop/): [VelObserver](https://posmo.coop/projekte/velobserver-civic-tech-fuer-gute-veloinfrastruktur) - Route, Ride, Rate, Repeat! 
 * Ankündigungen
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
