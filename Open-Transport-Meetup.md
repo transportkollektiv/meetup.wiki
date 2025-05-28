@@ -7,10 +7,10 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### Nächstes OTM: 14.05.2025, 20h CEST: Jens Flemming: Public Transport Stop Analysis for OSM
+### Nächstes OTM: 28.05.2025, 20h CEST: Jannis R: GTFS-RT für den VBB
 
 * Willkommen
-* Jens Flemming: [Public Transport Stop Analysis for OSM (PTSA)](https://gauss.whz.de/ptsa/)
+* [Jannis R](https://jannisr.de): [GTFS Realtime (GTFS-RT) für den VBB](https://production.gtfsrt.vbb.de)
 * Ankündigungen
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
