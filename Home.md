@@ -7,11 +7,9 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### Nächstes OTM: 28.05.2025, 20h CEST: Jannis R: GTFS-RT für den VBB
+### Nächstes OTM: 11.06.2025, 20h CEST: Offener Austausch
 
-* Willkommen
-* [Jannis R](https://jannisr.de): [GTFS Realtime (GTFS-RT) für den VBB](https://production.gtfsrt.vbb.de)
-* Ankündigungen
+* Offener Austausch
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
