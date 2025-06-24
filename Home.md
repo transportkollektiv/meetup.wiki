@@ -7,9 +7,11 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### Nächstes OTM: 11.06.2025, 20h CEST: Offener Austausch
+### Nächstes OTM: 25.06.2025, 20h CEST: Michael Lorenzen (VBN): Der DELFI GTFS-RT Feed
 
-* Offener Austausch
+* Willkommen
+* Michael Lorenzen (VBN): Der DELFI GTFS-RT Feed
+* Werbeblock, Ankündigungen
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
