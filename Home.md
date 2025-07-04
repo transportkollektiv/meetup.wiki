@@ -7,11 +7,12 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### Nächstes OTM: 25.06.2025, 20h CEST: Michael Lorenzen (VBN): Der DELFI GTFS-RT Feed
+### Next OTM: 2025-07-09, 8pm CEST: Holger Bruch: Converting DELFI NeTEx to GTFS - Challenges and Learnings
 
-* Willkommen
-* Michael Lorenzen (VBN): Der DELFI GTFS-RT Feed
-* Werbeblock, Ankündigungen
+* Welcome
+* Holger Bruch: Converting DELFI NeTEx to GTFS - Challenges and Learnings
+  * Technical deep dive into NeTEx to GTFS mappings, data quality issues and transformation approaches.
+* Announcements
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
