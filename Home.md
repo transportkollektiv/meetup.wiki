@@ -7,10 +7,12 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### Nächstes Meetup: 23.7.2025, 20h: Marudor ([bahn.expert](https://bahn.expert))
+Am 3.9. machen wir (Spät-)Sommerpause. Mit neuen Themen geht es weiter ab dem 17.9. Angefragt sind z.B. Samtrafiken, Träwelling, CMD,...
+
+### Nächstes Meetup: 17.9.2025, 20h (Thema noch offen)
 
 * Willkommen
-* Marudor ([bahn.expert](https://bahn.expert))
+* Thema noch offen
 * Werbeblock / Ankündigungen
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
