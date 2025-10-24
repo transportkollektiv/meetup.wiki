@@ -7,11 +7,10 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### Nächstes OTM: 17.09.2025: Tobias Jordans (FixMyCity GmbH): [TILDA-Radverkehr](https://tilda-geo.de/)
+### Nächstes OTM: 29.10.2025: Offener Austausch
 
 * Willkommen
-* Tobias Jordans (FixMyCity GmBH): 
-  Wie mit TILDA-Radverkehr gut aufbereitete Daten aus OpenStreetMap Planungsprozesse beschleunigen können. Außerdem machen wir einen Exkurs in die laufende Datenaktualisierung am Beispiel von TILDA-Parkraum.
+* Offener Austausch
 * Werbeblock / Ankündigungen
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
