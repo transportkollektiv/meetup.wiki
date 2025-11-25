@@ -7,10 +7,10 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### Nächstes OTM: 26.11.2025: Offener Austausch oder Vortrag
+### Nächstes OTM: 26.11.2025: cyclebee
 
 * Willkommen
-* Offener Austausch oder Vortag (noch offen)
+* Matthias von cyclebee: _Wir sind cyclebee und wir entwickeln eine personalisierte, kollaborative All-In-One Radreise-App. Außerdem betreiben wir das Bahn-Rad-Infoforum cyclebeeOnRails. Wir beschäftigen uns mit der Kombination Rad&Bahn, Rad&Shuttles/LastMile/OnDemand und Radverleih. Matthias ist CTO (Finanzer) und zweiter Programmierer, verantwortlich für Datenmanagement._
 * Werbeblock / Ankündigungen
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
