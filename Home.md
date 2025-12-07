@@ -7,11 +7,14 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### Nächstes OTM: 26.11.2025: cyclebee
+### Next OTM: 10.12.2025: On-Demand: GOFS & DELFI's ODIN-MP
 
-* Willkommen
-* Matthias von cyclebee: _Wir sind cyclebee und wir entwickeln eine personalisierte, kollaborative All-In-One Radreise-App. Außerdem betreiben wir das Bahn-Rad-Infoforum cyclebeeOnRails. Wir beschäftigen uns mit der Kombination Rad&Bahn, Rad&Shuttles/LastMile/OnDemand und Radverleih. Matthias ist CTO (Finanzer) und zweiter Programmierer, verantwortlich für Datenmanagement._
-* Werbeblock / Ankündigungen
+* Welcome / Willkommen
+* Isabelle de Robert: GOFS - General On-Demand Feed Specification (in English)
+* Andreas Köhler, Anke Beckert: ODIN MP (in German, Slides in English, we try to provide subtitles): 
+**Ziel von „ODIN-MP“** ist die Entwicklung eines anbieterübergreifenden OnDemand-Adapters. Über den Adapter kommunizieren OnDemand-Systeme mit Mobilitätsplattformen. Standardisierte Datenformate und der OnDemand-Adapters sollen es ermöglichen, dass verschiedene Verkehrsverbünde als Plattformbetreiber und Anbieter von OnDemand-Verkehren ihre Daten und Dienste leicht bundesweit austauschen und integrieren können. / 
+**The aim of “ODIN-MP”** is to develop a cross-provider on-demand adapter. On-demand systems exchange with mobility platforms via an adapter. Standardized data formats and the on-demand adapter are intended to enable various transport agencies, as platform operators and providers of on-demand transport services, to easily exchange and integrate their data and services nationwide.
+* Announcements
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
