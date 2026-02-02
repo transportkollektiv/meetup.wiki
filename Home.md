@@ -9,7 +9,8 @@ Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick
 
 ### Next OTM: 04.02.2026: Mark Stosberg: Sidewalk Priority Toolkit (in English)
 * Welcome
-* Mark Stosberg: [Sidewalk Priority Toolkit](https://mark.stosberg.com/toolkit-for-sidewalk-location-priority/)
+* Mark Stosberg: [Sidewalk Priority Toolkit](https://mark.stosberg.com/toolkit-for-sidewalk-location-priority/):
+  Mark Stosberg will be presenting a new QGIS plugin, "Sidewalk Priority Toolkit". Developed with prioritizing sidewalk funding in mind, the general principles apply any time you have diverse sets of spatial data you wish to factor into a single priority metric or heatmap.
 * Announcements
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
