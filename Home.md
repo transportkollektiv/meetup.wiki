@@ -7,7 +7,7 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### Next OTM: 04.12.2026: Mark Stosberg: Sidewalk Priority Toolkit (in English)
+### Next OTM: 04.02.2026: Mark Stosberg: Sidewalk Priority Toolkit (in English)
 * Welcome
 * Mark Stosberg: [Sidewalk Priority Toolkit](https://mark.stosberg.com/toolkit-for-sidewalk-location-priority/)
 * Announcements
