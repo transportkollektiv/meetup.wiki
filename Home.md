@@ -7,14 +7,15 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### Next OTM: 04.02.2026: Mark Stosberg: Sidewalk Priority Toolkit (in English)
-* Welcome
-* Mark Stosberg: [Sidewalk Priority Toolkit](https://mark.stosberg.com/toolkit-for-sidewalk-location-priority/):
-  Mark Stosberg will be presenting a new QGIS plugin, "Sidewalk Priority Toolkit". Developed with prioritizing sidewalk funding in mind, the general principles apply any time you have diverse sets of spatial data you wish to factor into a single priority metric or heatmap.
-* Announcements
+### Next OTM: 18.02.2026: McToel: Bahnvorhersage
+* Willkommen
+* [McToel](): Historische Verspätungsdaten für Züge in Deutschland ([Mastodon-Ankündigung](https://mastodon.social/@mctoel/116018638478332555))
+  Der Entwickler von Bahn-Vorhersage und Verkehrswendeaktivist Theo Döllmann macht seit Jahren Verspätungsdaten von Zügen und daraus abgeleitete Prognose unter [bahnvorhersage.de](https://bahnvorhersage.de/) zugänglich. Beim nächsten OTM stellt er den nun veröffentlichten Datensatz hierzu vor.
+* Ankündigungen/Werbeblock
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
+### Save-the-date: OTM March 4th, 2026: Organic Maps: GTFS + OpenStreetMap + Organic Maps = Public Transport for everyone
 
 ***
 
