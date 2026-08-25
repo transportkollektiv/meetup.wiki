@@ -7,14 +7,12 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-### Next OTM: March 18th, 2026: [openTNF](https://www.opentnf.org/) – efficient data exchange in accordance with INSPIRE DS TN
+### Next OTM: September 2nd, 2026: SIRI for Norway - collecting and distributing SIRI data for all of Norway
 * Welcome
-* **Anders Nilsson, Lars Wikström, and Markus Living (TRIONA): [openTNF](https://www.opentnf.org/) – efficient data exchange in accordance with INSPIRE DS TN**
-  Anders Nilsson, Lars Wikström, and Markus Living will present openTNF, an open, efficient, and INSPIRE DS TN-compliant data exchange standard for road, bicycle, and pedestrian networks.
-  Although INSPIRE DS TN has been available for many years, transport network data is only available for a few regions in Europe, and is particularly rare at the local level. 
-The Geopackage-based, INSPIRE DS TN-compliant openTNF standard is successfully used in Norway and Sweden for data exchange between municipalities and government agencies, enabling the publication of an integrated, nationwide road network.
-  Anders Nilsson, Lars Wikström, and Markus Living will present the complexity of INSPIRE DS TN publication in the past and explain how openTNF enables compliance with EU regulations AND provides a data exchange mechanism that works in practice.
+* Andreas Tryti, Mathias Schläffer ([ENTUR](https://entur.no/)): Andreas and Mathias will present the work at Entur to collect and distribute SIRI data for all of Norway. They will explain how they have used the Nordic SIRI profile, extensive validation and insight tools for quality assessment to ensure high-quality SIRI data across more than 70 feeds.
 * Announcements
+  * September 30th: [Ilya Zverev](https://github.com/Zverik): Offline GTFS Transit Routing for apps
+  * October 8th/9th: [Open Transport Unconference](https://open-transport.org/) in Bern
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
