@@ -7,14 +7,14 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
-**Note: we postponed ENTUR's presentation to September 16th**
 
-### Next OTM: September 16th, 2026: SIRI for Norway - collecting and distributing SIRI data for all of Norway
+### Next OTM: September 30th, 2026: Ilya Zverev: GTFS-Binary
 * Welcome
-* Andreas Tryti, Mathias Schläffer ([ENTUR](https://entur.no/)): Andreas and Mathias will present the work at Entur to collect and distribute SIRI data for all of Norway. They will explain how they have used the Nordic SIRI profile, extensive validation and insight tools for quality assessment to ensure high-quality SIRI data across more than 70 feeds.
+* [Ilya Zverev](https://github.com/Zverik): [GTFS-Binary](https://github.com/Zverik/gtfs-binary), a packaging format for public transit data
 * Announcements
-  * September 30th: [Ilya Zverev](https://github.com/Zverik): Offline GTFS Transit Routing for apps
   * October 8th/9th: [Open Transport Unconference](https://open-transport.org/) in Bern
+  * October 21st: [MobiData BW Barcamp](https://www.delfi.de/de/aktuelles/) in Stuttgart
+  * November 19th/20th: [DELFI Family&Friends](https://www.delfi.de/de/aktuelles/) in Gelsenkirchen
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
