@@ -8,14 +8,13 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
 
-### Next OTM: October 14th, 2026: [Julian Villafuerte Diaz](https://julian.city): [Croquis](https://croquis.comotive.net)
+### Next OTM: October 28th, 2026: [Dr. Kangkan Dev Choudhury](https://www.linkedin.com/in/dr-kangkan-dev-choudhury-90ba14297/): [transport-validator-pathways](https://github.com/kangkandc1/transport-validator-pathways) (in English)
 * Welcome
-* [Julian Villafuerte Diaz](https://julian.city): [Croquis](https://croquis.comotive.net), a transit sketch planning tool
+* [Dr. Kangkan Dev Choudhury](https://www.linkedin.com/in/dr-kangkan-dev-choudhury-90ba14297/): [transport-validator-pathways](https://github.com/kangkandc1/transport-validator-pathways), validating GTFS pathways
 * Announcements
-  * October 21st: [MobiData BW Barcamp](https://www.delfi.de/de/aktuelles/) in Stuttgart
   * November 19th/20th: [DELFI Family&Friends](https://www.delfi.de/de/aktuelles/) in Gelsenkirchen
   * November 21st: OpenTransport Hackday at MOBIDROM Office in Düsseldorf
-
+ 
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
