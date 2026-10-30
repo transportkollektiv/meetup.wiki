@@ -8,13 +8,22 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
 
-### Next OTM: October 28th, 2026: [Dr. Kangkan Dev Choudhury](https://www.linkedin.com/in/dr-kangkan-dev-choudhury-90ba14297/): [transport-validator-pathways](https://github.com/kangkandc1/transport-validator-pathways) (in English)
+### Next OTM: November 11th, 2026: [Vitor George](https://www.linkedin.com/in/vitorgeorge/): [OSM for Cities](http://osmforcities.org/) (in English)
 * Welcome
-* [Dr. Kangkan Dev Choudhury](https://www.linkedin.com/in/dr-kangkan-dev-choudhury-90ba14297/): [transport-validator-pathways](https://github.com/kangkandc1/transport-validator-pathways), validating GTFS pathways
+* [Vitor George](https://www.linkedin.com/in/vitorgeorge/): [OSM for Cities](http://osmforcities.org/)
 * Announcements
-  * November 19th/20th: [DELFI Family&Friends](https://www.delfi.de/de/aktuelles/) in Gelsenkirchen
-  * November 21st: OpenTransport Hackday at MOBIDROM Office in Düsseldorf
- 
+  - [Online-Meet-Up: «Nahtlos unterwegs im öV: Wie Daten, Systeme und Services die Mobilität gestalten»](https://nahtlos-unterwegs-im-oev.event.sbb.ch/) (SBB): 05.11.2026
+  - [DINAcon 2026](https://dinacon.ch/), Bern: 18.11.2026
+  - [DELFI Family&Friends](https://www.delfi.de/de/aktuelles/) in Gelsenkirchen, 19./20. November
+  - OpenTransport Hackday at MOBIDROM Office in Düsseldorf 21. November 
+  - OpenTransportMeetup 2026-11-25: Felix Gündling, MOBIDROM: OSM-RT, OpenLR; Holger Bruch: DATEX2-JSON, DATEX2-Geoparquet (DE)
+  - [NAPCORE Mobility Data Days 2026](https://napcore.eu/about-registration-2026/), Athen: 25-26.11.2026
+  - 40C3, Hamburg: 27.-30.12.2026
+  - [FOSDEM 2027](https://fosdem.org/2027/), Brüssel: 30.-31.01.2027
+  - [FOSSGIS-Konferenz 2027](https://fossgis-konferenz.de/2027/), Heidelberg: 09-13.03.2027
+  - [opentransportdata.swiss - Community Day](https://community-day-2027.event.sbb.ch/de/), Bern: 17.03.2027
+  - [ERA Rail Data Forum](https://www.era.europa.eu/content/rail-data-forum-2027-call-abstracts), Mulhouse: 08-10.06.2027
+
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
 
