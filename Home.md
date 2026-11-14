@@ -8,11 +8,11 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
 
-### Next OTM: November 11th, 2026: [Vitor George](https://www.linkedin.com/in/vitorgeorge/): [OSM for Cities](http://osmforcities.org/) (in English)
+### Next OTM: November 25th, 2026: [Johannes Götz](https://www.linkedin.com/in/johannes--goetz/) (MOBIDROM), [Felix Gündling](https://www.linkedin.com/in/felixguendling/) (MOTIS), [Holger Bruch](https://www.linkedin.com/in/holger-bruch-3602946/): Road Closures Data Formats (in English)
 * Welcome
-* [Vitor George](https://www.linkedin.com/in/vitorgeorge/): [OSM for Cities](http://osmforcities.org/)
+* [Johannes Götz](https://www.linkedin.com/in/johannes--goetz/) (MOBIDROM), [Felix Gündling](https://www.linkedin.com/in/felixguendling/) (MOTIS): DATEXII Roadworks, OpenLR, OSM-RT for Routing
+* [Holger Bruch](https://www.linkedin.com/in/holger-bruch-3602946/): [datex2-xml2json](https://github.com/datex2-tools/datex2-xml2json) - DATEXII transformed to DATEXII v3.7 JSON, CIFS, GeoJSON or GeoParquet and [DATEXII Publications-Issue Tracker](https://github.com/datex2-tools/datex2-publications-issues)
 * Announcements
-  - [Online-Meet-Up: «Nahtlos unterwegs im öV: Wie Daten, Systeme und Services die Mobilität gestalten»](https://nahtlos-unterwegs-im-oev.event.sbb.ch/) (SBB): 05.11.2026
   - [DINAcon 2026](https://dinacon.ch/), Bern: 18.11.2026
   - [DELFI Family&Friends](https://www.delfi.de/de/aktuelles/) in Gelsenkirchen, 19./20. November
   - OpenTransport Hackday at MOBIDROM Office in Düsseldorf 21. November 
