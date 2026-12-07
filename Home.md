@@ -8,17 +8,11 @@ Regelmäßige Treffen finden 2-wöchentlich am Mittwoch um 20 Uhr in [Big Blue B
 Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick, um was es beim nächsten Meetup gehen wird.
 
 
-### Next OTM: November 25th, 2026: [Johannes Götz](https://www.linkedin.com/in/johannes--goetz/) (MOBIDROM), [Felix Gündling](https://www.linkedin.com/in/felixguendling/) (MOTIS), [Holger Bruch](https://www.linkedin.com/in/holger-bruch-3602946/): Road Closures Data Formats (in English)
-* Welcome
-* [Johannes Götz](https://www.linkedin.com/in/johannes--goetz/) (MOBIDROM), [Felix Gündling](https://www.linkedin.com/in/felixguendling/) (MOTIS): DATEXII Roadworks, OpenLR, OSM-RT for Routing
-* [Holger Bruch](https://www.linkedin.com/in/holger-bruch-3602946/): [datex2-xml2json](https://github.com/datex2-tools/datex2-xml2json) - DATEXII transformed to DATEXII v3.7 JSON, CIFS, GeoJSON or GeoParquet and [DATEXII Publications-Issue Tracker](https://github.com/datex2-tools/datex2-publications-issues)
-* Announcements
-  - [DINAcon 2026](https://dinacon.ch/), Bern: 18.11.2026
-  - [DELFI Family&Friends](https://www.delfi.de/de/aktuelles/) in Gelsenkirchen, 19./20. November
-  - OpenTransport Hackday at MOBIDROM Office in Düsseldorf 21. November 
-  - OpenTransportMeetup 2026-11-25: Felix Gündling, MOBIDROM: OSM-RT, OpenLR; Holger Bruch: DATEX2-JSON, DATEX2-Geoparquet (DE)
-  - [NAPCORE Mobility Data Days 2026](https://napcore.eu/about-registration-2026/), Athen: 25-26.11.2026
-  - 40C3, Hamburg: 27.-30.12.2026
+### Nächstes OTM: 9. Dezember 2026 - Sebastian Knopf: Qualitätsmonitoring von Echtzeitdaten
+
+* Willkommen
+* Sebastian Knopf: Qualitätsmonitoring von Echtzeitdaten - Echtzeitdaten verschiedener Art gehören zwischenzeitlich zum erwarteten Standard in der Fahrgastinformation. Dennoch gibt es immer wieder Fälle, in denen keine Echtzeitinformationen für Fahrten oder Linien verfügbar sind. Grund dafür sind in vielen Fällen Qualitätsprobleme, die die Verarbeitung der Daten einschränken. Sebastian erklärt, wie diese Probleme entstehen, gezielt überwacht und möglichst früh in der Datenkette behoben werden können
+* Ankündigungen
   - [FOSDEM 2027](https://fosdem.org/2027/), Brüssel: 30.-31.01.2027
   - [FOSSGIS-Konferenz 2027](https://fossgis-konferenz.de/2027/), Heidelberg: 09-13.03.2027
   - [opentransportdata.swiss - Community Day](https://community-day-2027.event.sbb.ch/de/), Bern: 17.03.2027
@@ -26,7 +20,6 @@ Das Wiki dokumentiert die bisher stattgefundenen Meetups und gibt einen Ausblick
 
 
 Im [öffentlichen Pad](https://hackmd.okfn.de/opentransportmeetup) wird das nächste Meetup geplant
-
 
 ***
 
